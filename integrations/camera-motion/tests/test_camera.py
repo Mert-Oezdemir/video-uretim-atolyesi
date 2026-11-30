@@ -1,5 +1,8 @@
 import importlib.util
 import tempfile
+import os
+import subprocess
+import sys
 import unittest
 from pathlib import Path
 from types import SimpleNamespace
@@ -20,6 +23,12 @@ class CameraTest(unittest.TestCase):
     def test_catalog(self):
         self.assertEqual(len(camera.MOVES), 12)
         self.assertEqual(camera.SIZES["9:16"], (720, 1280))
+
+    def test_list_with_legacy_console_encoding(self):
+        result = subprocess.run([sys.executable, str(Path(camera.__file__)), "list"],
+                                env={**os.environ, "PYTHONIOENCODING": "cp1252"},
+                                capture_output=True, check=True)
+        self.assertIn("Yavaş yaklaşma", result.stdout.decode("utf-8"))
 
     def test_no_network_default(self):
         with tempfile.TemporaryDirectory() as root, patch.object(camera.subprocess, "run") as run:

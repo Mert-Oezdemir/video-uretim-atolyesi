@@ -5,6 +5,7 @@ import argparse
 import importlib.metadata as metadata
 import json
 import math
+import os
 import re
 import shutil
 import subprocess
@@ -107,7 +108,8 @@ def render(args):
                    "--move", args.move, "--duration", str(args.duration),
                    "--fov", str(args.fov), "--fps", str(args.fps),
                    "--width", str(w), "--height", str(h), "--out", str(path)]
-        subprocess.run(command, check=True, timeout=900, cwd=tmp)
+        subprocess.run(command, check=True, timeout=900, cwd=tmp,
+                       env={**os.environ, "PYTHONIOENCODING": "utf-8"})
         checked = probe(path, w, h, args.duration, args.fps)
         manifest = {"backend": "camsketch", "revision": REVISION,
                     "move": args.move, "aspect": args.aspect,
@@ -158,4 +160,7 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
+    # Windows redirected consoles may default to cp1252, not Turkish UTF-8.
+    sys.stdout.reconfigure(encoding="utf-8", errors="backslashreplace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="backslashreplace")
     raise SystemExit(main())
