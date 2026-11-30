@@ -3,6 +3,7 @@
 /.local/
 /.work/
 /.venv/
+/.venv-camera/
 .hyperframes/
 node_modules/
 __pycache__/
