@@ -21,3 +21,8 @@ Yerel tek ajan akışı şu sırayı izler. Önce `doctor` ve `init` çalıştı
 4. `integrations/blender-higgsfield/docs/ACCEPTANCE.md`
 
 dosyalarını oku. Kurulum tespiti için **entegrasyon klasöründe** `python scripts/doctor.py --json` çalıştır. Offline tanılama MCP'nin gerçekten bağlı olduğunu **kanıtlamaz**; canlı bağlantıyı salt-okunur MCP çağrısıyla ayrıca doğrula. Bulut modelleri için OAuth ve hesap onayını kullanıcı tamamlar; tahmini kredi/maliyet ve izin olmadan ücretli üretime geçme. Önce küçük ücretsiz önizleme, sonra kullanıcı incelemesi, sonra final. Ana atölyenin mevcut iş güvenliği ve onay protokolü geçerli kalır.
+
+
+## Kamera hareketi referansı
+
+Kamera yörüngesi, hareket referansı, CamSketch, Three.js ile basit önizleme veya MAGI-2/Seedance kamera karşılaştırması istenirse önce `integrations/camera-motion/AGENTS.md`, `README.md`, `SKILL.md` ve `TEST-PLAN.md` oku. Doctor ve list salt okunurdur; kurulum/ağ erişimi, bulut yükleme ve ücretli üretim için ayrı izinler gerekir. Ana Blender ve kurgu akışını koru.

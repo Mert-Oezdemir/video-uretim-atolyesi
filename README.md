@@ -20,6 +20,10 @@ Windows ve Türkçe ekran anlatımları için yerel video üretim başlangıç k
 **Ajanlar:** Önce [ajan çalışma kitabını](integrations/blender-higgsfield/AGENT-RUNBOOK.md), [video teknoloji envanterini](integrations/blender-higgsfield/docs/VIDEO-ENVANTER.md) ve [kabul ölçütlerini](integrations/blender-higgsfield/docs/ACCEPTANCE.md) okuyun. GitHub'daki dosyaların varlığı, Blender uygulamasının veya bir bulut hesabının bilgisayarda kurulduğu anlamına gelmez; gerçek ortamı `python integrations/blender-higgsfield/scripts/doctor.py --json` ile denetleyin. Bu kontrol de canlı MCP bağlantısını kanıtlamaz.
 
 
+## Hafif kamera hareketi referansı (opsiyonel)
+
+[Camera Motion / CamSketch](integrations/camera-motion/README.md) modülü, Blender gerektirmeden 12 hazır kamera hareketini yerel MP4 referansına dönüştürmek için ayrı, isteğe bağlı bir adaptördür. Three.js CDN erişimi gerektirir; kurulum ve gerçek render ayrı doğrulanır. MAGI-2/Seedance referans desteği ve kredi onayı olmadan buluta medya göndermez. Ana kurgu ve Blender akışı değişmedi.
+
 ## İlk deneme
 
 Python 3.10 veya üzeri ve `PATH` üzerinde `ffmpeg` ile `ffprobe` gerekir. FFmpeg dağıtımında `libx264` veya `libopenh264` kodlayıcısı olmalı. Kurulumdan sonra yeni bir PowerShell aç. [Python](https://www.python.org/downloads/windows/) · [FFmpeg Windows indirme bağlantıları](https://ffmpeg.org/download.html#build-windows)

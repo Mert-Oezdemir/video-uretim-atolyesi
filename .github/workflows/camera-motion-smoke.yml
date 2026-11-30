@@ -1,0 +1,26 @@
+name: Camera motion offline smoke
+on:
+  push:
+    paths:
+      - 'integrations/camera-motion/**'
+      - '.github/workflows/camera-motion-smoke.yml'
+  pull_request:
+    paths:
+      - 'integrations/camera-motion/**'
+      - '.github/workflows/camera-motion-smoke.yml'
+permissions:
+  contents: read
+jobs:
+  smoke:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: python -m unittest discover -s integrations/camera-motion/tests -v
+      - run: python integrations/camera-motion/camera.py list
+      - run: python integrations/camera-motion/camera.py doctor
