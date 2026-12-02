@@ -15,3 +15,7 @@ Kök AGENTS.md kuralları önceliklidir. Bu dosyayı okuduktan sonra aynı dizin
 6. ACCEPTANCE.md ile QA; ana atölye önizlemesi, onay, final, paket. Açık yayın talimatı olmadan yayınlama.
 
 Her adımda üretilen gerçek dosya, gözlem, kullanılan araç/model ve kalan engelleri raporla. Bir prompt veya storyboard tamamlanmış video değildir.
+
+## Projeye uyarlama (zorunlu karar adımı)
+
+[AGENT-STARTER-PROMPT.md](AGENT-STARTER-PROMPT.md) yalnız örnek talimattır. Mevcut proje/brief ve kararları incele; uygun yöntem, ek gereksinimler, gerekçe ve alternatifleri belirle. Örnekteki stil öncelikleri genel öneridir; her projede aynı stil veya pilotu uygulama. Kritik bilinmeyenleri kullanıcıya sor; zaten bilinenleri tekrar sorma. Düşük riskli kararları gerekçeli varsayım olarak kaydet. Gerekirse dokuz kareye ilave storyboard kareleri oluştur. Onay kapıları değişmez.

@@ -51,3 +51,7 @@ jobs/<job>/
 Örnek JSON'u iş klasörüne kopyala ve ajanla doldur. Plan doğrulayıcısı biçim, zaman çizelgesi, kaynak/asset referansları ve bütçe taslağını kontrol eder; gerçeklik, lisans, medya varlığı ve kullanıcı onayı ayrıca kontrol edilir. Dokuz kare HTML'nin metinsel seçimi zaman çizelgesinde eşit aralıklı örneklemedir; gerçek storyboard için 9 görsel oluştur ve hareket başlangıç/bitişini ayrıca değerlendir.
 
 Bu modül yeni bir ücretli render motoru değildir. Yerel atölye araçlarıyla veya kullanıcı onaylı bulut aracından alınan kliplerle uygulanır. Hiçbir otomatik yayın/ücretli çağrı içermez.
+
+## Örnek agent komutu ve projeye uyarlama
+
+[AGENT-STARTER-PROMPT.md](AGENT-STARTER-PROMPT.md) kopyalanabilir örnek başlangıç komutunu ve proje karar kaydı şablonunu içerir. Örnek pilot, araç ve storyboard kapsamı sabit gereksinim değildir. Ajan önce projeyi inceler, ek ihtiyaçları düşünür, önemli belirsizlikleri sorar ve düşük riskli varsayımları kaydeder. Gereksiz kurulum yapmaz; mevcut onay kapıları geçerlidir.

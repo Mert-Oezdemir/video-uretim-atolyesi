@@ -39,3 +39,7 @@ Teslimde gerçek dosya, süre/çözünürlük/fps, kaynak ve hak kontrolü, kred
 
 ## 7. Öğrenme
 Yayın sonrası kullanıcı sağlarsa retention, izlenme süresi, hook düşüşü, A/B sonuçlarını sahne ID'leriyle ilişkilendir. Korelasyonu neden gibi anlatma. Bir sonraki test için tek değişken seç. Öğrenimi yerel kayıt ve mevcut production-knowledge/LEARNING-LOG.md formatında (kişisel veri olmadan) kaydet.
+
+## 8. Projeye göre gereksinim keşfi
+
+[Örnek başlangıç komutunu](AGENT-STARTER-PROMPT.md) proje bağlamına göre yorumla. İlk adımda mevcut dosya/brief/araçları incele; gereksinimleri zorunlu, isteğe bağlı ve gereksiz olarak ayır. Ek ihtiyaçları yalnız örnekteki araçlarla sınırlama: konu, format, ses, yerelleştirme, varlıklar, erişilebilirlik, haklar, kalite, süre, bütçe, donanım ve teslim koşullarını değerlendir. Kritik karar eksikse odaklı soru sor; düşük riskli ve geri alınabilir kararları mevcut kanıta dayanarak al, varsayımı raporla. Engellenmeyen yerel hazırlıklara devam et. Seçilen yöntemi ve sapmaları (ör. ilave storyboard kareleri) gerekçelendir; mevcut kalite/onay kapılarını düşürme.
