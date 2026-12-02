@@ -41,3 +41,7 @@ Bu üç komut otomatik kurulumda çalışmaz; hesap yetkisini sen verirsin. Chat
 | Oyun / emlak / ürün konfigüratörleri | Uygulama örnekleri | Bu starter kapsamında ayrıca geliştirilmedi |
 
 Video içeriklerinde gerçekçi olay canlandırmalarını **yapay canlandırma** olarak etiketle.
+
+## Üretimden önce hata önleme
+
+Higgsfield ile üretim planlanıyorsa [üretim bilgi kütüphanesini](production-knowledge/README.md) ve [prompt rehberini](production-knowledge/PROMPT-PLAYBOOK.md) oku. Model adı, süre ve referans desteği ile kredi fiyatı hesabın güncel arayüzünde kontrol edilmelidir. Yerleşim/motion guide, karakter ve doku referanslarını önceden hazırla. Onay olmadan ücretli test veya yükleme yok. Eğitimdeki gözlemler yerel doğrulama değildir.
