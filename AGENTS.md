@@ -30,3 +30,7 @@ Kamera yörüngesi, hareket referansı, CamSketch, Three.js ile basit önizleme 
 ## Haricî video / 3D referansları (isteğe bağlı)
 
 Kodla MP4, referanstan mekanizma/ev/dekor, Blender kamera planlama veya 3D ön-görselleştirme (previs) istenirse mevcut Blender runbook'una ek olarak `integrations/blender-higgsfield/docs/EXTERNAL-REFERENCES.md` dosyasının yalnız ilgili bölümünü oku. Kaynakları kurulu sayma; mevcut yerel araçlar yeterliyse yeni skill, MCP, bağımlılık veya bulut servisi ekleme. Ana üretim ve onay akışı değişmez.
+
+## AI video üretiminde deneyimden öğrenme
+
+Üretken video, görselden videoya, karakter/ürün tutarlılığı, kamera/hareket ve VFX görevlerinde, model çağrısından önce `integrations/blender-higgsfield/docs/production-knowledge/README.md`, `FAILURE-PATTERNS.md` ve `PRODUCTION-PROTOCOL.md` (aynı dizinde) dosyalarını oku; ihtiyaca göre `PROMPT-PLAYBOOK.md` kullan. Shot planında ilgili hata ID'lerini, referans rollerini, korunacak/değişecek öğeleri ve kabul ölçütlerini yaz. Önce ücretsiz önizleme; hak, yetki, model sınırı ve maliyet doğrulanmadan bulut işlemi yapma. Başarısız aynı hipotezi körlemesine tekrarlama; `LEARNING-LOG.md` ile gözlem, değişken ve kanıtı kaydet. Kaynak vakalarını kendi testinmiş gibi sunma. Özel medya ve kişisel kayıtları yerel tut; ana onay protokolü geçerlidir.
