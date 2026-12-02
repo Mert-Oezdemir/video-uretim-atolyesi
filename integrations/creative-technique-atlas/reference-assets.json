@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "Selected linked examples; not downloaded; source-page metadata, not independent rights adjudication.",
+  "assets": [
+    {
+      "term_ids": [
+        "world_tradition.ukiyo-e",
+        "medium.woodcut"
+      ],
+      "title": "Under the Wave off Kanagawa (The Great Wave)",
+      "creator": "Katsushika Hokusai",
+      "asset_page": "https://www.metmuseum.org/art/collection/search/56353",
+      "media": "image",
+      "rights_label": "Public Domain (Met page)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution": "Katsushika Hokusai, The Metropolitan Museum of Art",
+      "note": "Museum work page with image; check page for current asset terms.",
+      "review_status": "source_page_metadata_checked",
+      "downloaded": false,
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "term_ids": [
+        "art_movement.neo-impressionism"
+      ],
+      "title": "Science, Art and Technology: Seurat and pointillism",
+      "creator": "Georges Seurat; Art Institute of Chicago educational page",
+      "asset_page": "https://archive.artic.edu/sciarttech/global_pages/g3.4.html",
+      "media": "image",
+      "rights_label": "reference_only; asset rights not established",
+      "license_url": null,
+      "attribution": "Georges Seurat / Art Institute of Chicago",
+      "note": "Use as study link; not authorization to redistribute site imagery.",
+      "review_status": "source_page_metadata_checked",
+      "downloaded": false,
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "term_ids": [
+        "animation_method.frame-by-frame-animation",
+        "animation_principle.timing"
+      ],
+      "title": "Muybridge horse gallop animated",
+      "creator": "Eadweard Muybridge (original photographs)",
+      "asset_page": "https://commons.wikimedia.org/wiki/File:Muybridge_horse_gallop_animated.gif",
+      "media": "video",
+      "rights_label": "Public Domain Mark 1.0 (Commons page)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution": "Eadweard Muybridge / Wikimedia Commons contributors",
+      "note": "Motion-study sequence, not a modern hand-drawn animation example.",
+      "review_status": "source_page_metadata_checked",
+      "downloaded": false,
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "term_ids": [
+        "lighting.three-point-lighting",
+        "lighting.key-light",
+        "lighting.fill-light",
+        "lighting.backlight"
+      ],
+      "title": "Three-point lighting diagram",
+      "creator": "Theonlysilentbob, Tomtheman5, Belbury",
+      "asset_page": "https://commons.wikimedia.org/wiki/File:Three-point_lighting_diagram.svg",
+      "media": "image",
+      "rights_label": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Theonlysilentbob; SVG conversion Tomtheman5; edits Belbury / Wikimedia Commons",
+      "note": "Diagram of key, fill and backlight.",
+      "review_status": "source_page_metadata_checked",
+      "downloaded": false,
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "term_ids": [
+        "sound_story.foley",
+        "sound_story.hard-sound-effects"
+      ],
+      "title": "Footsteps Different Variations Street 2",
+      "creator": "Rudmer_Rotteveel",
+      "asset_page": "https://freesound.org/people/Rudmer_Rotteveel/sounds/316919/",
+      "media": "audio",
+      "rights_label": "CC0 1.0 (Freesound page)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Rudmer_Rotteveel / Freesound",
+      "note": "Recorded variations of footsteps; listening example.",
+      "review_status": "source_page_metadata_checked",
+      "downloaded": false,
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "term_ids": [
+        "sound_story.foley",
+        "sound_story.hard-sound-effects"
+      ],
+      "title": "FPS Footsteps Loop",
+      "creator": "qubodup; source sounds Fission9 and jtnewlin13",
+      "asset_page": "https://freesound.org/people/qubodup/sounds/816019/",
+      "media": "audio",
+      "rights_label": "CC0 1.0 (Freesound page)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "qubodup / Freesound; source sounds Fission9 and jtnewlin13",
+      "note": "Loopable footsteps example.",
+      "review_status": "source_page_metadata_checked",
+      "downloaded": false,
+      "reviewed_on": "2026-12-02"
+    }
+  ]
+}
