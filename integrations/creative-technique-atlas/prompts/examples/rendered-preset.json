@@ -1,0 +1,8 @@
+{
+  "id": "cinematic-textured-2d",
+  "image": "A fictional mine worker holding a lantern, a dark abandoned tunnel, alert expression, lantern held near chest. Cinematic 2D Illustration: drawn characters with dramatic staging and film-like light; Textured Cartoon: simplified figures with visible paper or brush texture; Variable Line Weight: thicker and thinner lines shaping depth; Cel Shading: discrete hard-edged light and shadow bands; Exaggerated Proportions: selectively enlarge features for expression; Teal and Orange: cool blue-green tones opposed by warm orange; Rim Light: bright outline separating subject from background; Medium Close-up: frame chest and head. Organic drawn contours, tactile grain, expressive facial features; avoid glossy 3D. Preserve same face, coat, lantern hand and light direction. Aspect ratio 9:16.",
+  "motion": "The worker hears a distant voice and turns slowly over 6 seconds. Dolly In: translate camera toward subject; Anticipation: show preparation before the primary action. Preserve character, objects and screen direction; end at worker facing the tunnel opening.",
+  "audio": "quiet tunnel, distant wind and soft footsteps. Ambience: continuous environmental sound bed; Foley: perform synchronized everyday action sounds; Underscore: music supporting scene without dominating speech. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+  "edit": "cut from tunnel establishing shot to the worker reaction. Hard Cut: switch directly between shots. Maintain spatial and audio continuity.",
+  "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. No glossy 3D rendering"
+}
