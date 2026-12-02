@@ -9,9 +9,12 @@ Bu kütüphane, bir üretim deneyiminin derslerini gelecekteki çekimlere taşı
 | Hata kütüphanesi / vaka | [FAILURE-PATTERNS.md](FAILURE-PATTERNS.md) | Brief ve risk analizi |
 | Ön üretim / karar kapıları | [PRODUCTION-PROTOCOL.md](PRODUCTION-PROTOCOL.md) | Her üretimden önce |
 | Prompt / referans / hareket | [PROMPT-PLAYBOOK.md](PROMPT-PLAYBOOK.md) | Çekim tasarlarken |
+| Anlatı, oyunculuk, maliyet / Animals vaka çalışması | [CASE-ANIMALS.md](CASE-ANIMALS.md) | Karakterli kısa film ve röportaj kurgusu |
 | Deneyim kaydı / kalite | [LEARNING-LOG.md](LEARNING-LOG.md) | Aday çıktıyı değerlendirirken ve proje sonunda |
 
 ## Kaynak ve kanıt düzeyi
+
+- İkinci vaka: Adil'in **Animals** yapım eğitiminin kullanıcı tarafından paylaşılan Türkçe transkripti (00:00–16:43); [vaka ve zaman kodları](CASE-ANIMALS.md). Orijinal video/blog URL'si ve Acting Skill dosyası verilmedi. Vaka raporu, güncel ürün bilgisi veya kendi üretim testimiz değildir.
 
 - Vaka: [AI vs VFX: Round Three](https://www.youtube.com/watch?v=X7Uw_cWBpzs), kullanıcının paylaştığı Türkçe transkript (yaklaşık 15:12).
 - İlgili [Higgsfield blogu](https://higgsfield.ai/de/@adilinthewildtempo/blogs/10-000-vfx-vs-ai-who-wins) ve [Instant](https://higgsfield.ai/de/higgsfield-instant). Bağlantılar kaynak bulmak içindir; orijinal skill/prompt dosyalarının içeriği bağımsız doğrulanmadı. Bu depoda özgün uyarlamalar bulunur.

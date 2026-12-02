@@ -47,3 +47,32 @@ framing. Check first/middle/last frames and full playback.
 ```
 
 Hedef süre model limiti değildir; araç gerçekten desteklemiyorsa başka süre planla veya yerel render kullan. Üretimden önce ürün yazısı/logosu kritikse gerçek asset veya kompozit katmanla korumayı değerlendir.
+
+## Anlatı ve oyunculuk bileşenleri (Animals uyarlaması)
+
+Aşağıdaki özgün planlama şablonu videodaki özel Acting Skill'in kopyası değildir; model komutu değil, önce incelenecek taslaktır. [Kaynak vaka](CASE-ANIMALS.md).
+
+```text
+SHOT [ID] — A-roll / B-roll; narrative purpose [why this shot exists].
+Character identity [approved reference]; wardrobe [approved full outfit];
+location [reference or text]; props [role]; color palette [role only].
+Spoken line [exact dialogue and language].
+Objective [what the character wants from whom].
+Subtext [what the character conceals or doubts].
+Observable behavior [gaze target, hesitation, pace, restrained gesture].
+Reaction [other character's visible response]; no unnecessary extra actions.
+Camera [position, viewing direction, framing, motion]; show both reactions
+if required. Physical result [who can pass / what is blocked].
+Preserve [identity, framing, wardrobe, lighting, approved motion].
+Change only [requested detail]. Wardrobe allowed only in [shot IDs].
+Acceptance [dialogue, eye line, timing, anatomy, wardrobe, story outcome].
+Edit anchor [A-roll cue / B-roll insert / return]; sound [dialogue/ambience/silence].
+```
+
+**Karakter sheet:** Neutral grey background, close-up face on the left, full body on the right, complete extremities and distinctive anatomy visible. Match approved proportions; do not merge wardrobe into the identity reference unless requested.
+
+**Detay düzenleme:** Change only [specific sign/screen/object] in [selected area]. Preserve composition, subject identity, lighting, geometry and all other objects. Color-only reference: transfer the intended palette, not its camera angle or layout. Compare source/result; preservation is an acceptance test, not a model guarantee.
+
+**Örnek alt metin:** A character says that everything is fine, but wants the interviewer to believe it more than they believe it themselves. They glance toward the interviewer to check the reaction, hesitate before the final phrase, and try to maintain a polite expression. Keep the line unchanged. Choose voice after reviewing performance.
+
+**Önizleme:** Önce ücretsiz animatik veya still; bulut izni varsa modelin desteklediği en küçük test. Adayı seçmeden ses değiştirme veya final render yapma. Aynı take yükseltme desteğini doğrula; yoksa yeni aday olarak değerlendir.

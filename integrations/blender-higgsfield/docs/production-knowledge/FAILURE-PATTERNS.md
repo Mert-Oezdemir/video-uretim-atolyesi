@@ -20,6 +20,21 @@ VAKA sütunu videodaki transkriptin özgün özetidir; önleyici kural ve kabul 
 | FX-02 Süreklilik | 13:40–14:15: anlatıcı geleneksel versiyonda efekt öncesi yaratığın kaybolduğunu fark etti | Efekt öncesi/temas/sonrası kareleri ayrı kontrol et | Nesne sebepsiz kaybolmuyor; efekt sürekliliği |
 | ENG-01 Motor tercihi | 14:18–14:49: uzman hassas animasyonda geleneksel VFX'i tercih etti | Tam kontrol gereken hareketi Blender/VFX, belirsiz keşfi üretken model veya hibrit olarak planla | Kriteri karşılamayan modeli körlemesine yeniden çalıştırma |
 
+## Animals — ek vaka örüntüleri
+
+Kaynak: [Animals transkript özeti](CASE-ANIMALS.md); aşağıdaki AN-* kimlikleri VAKA/ÖNERİ olup yerel test sonucu değildir.
+
+| ID / kategori | VAKA (video zamanı) | ÖNERİ | Kabul |
+|---|---|---|---|
+| AN-REF-01 Anatomi/kostüm | 02:24–05:12: yanlış pati, eksik pantolon, kadraj dışı detay | Gri fonda yakın yüz + tam beden; tam kostüm ayrı; her rol için onaylı referans | Ayı patisi, boynuz, toynak, kıyafet ve siluet korunur |
+| AN-SET-01 Mekân | 05:14–07:19: kalabalık set, okunmaz WC, eski monitör, yanlış renk | Aksiyon alanı; tek bölge düzenlemesi; renk referansının yalnız palet rolü | Kadraj sabit, hedef detay doğru, hareket alanı yeterli |
+| AN-ACT-01 Oyunculuk | 07:46–09:24: ikna etmeye çalışan karakterin bakış ve duraksaması daha doğal bulundu | Replik + hedef + içsel çatışma + tepki; sonra ses seç | Sözcükler doğru, performans ve alt metin okunabilir |
+| AN-SWAP-01 Fikir testi | 09:33–10:26: kurt yerine insan tepkisi denendi | Uygunsa mevcut adayda tek karakter swap; önce küçük kapsamlı onaylı test | Sadece hedef karakter değişir, tepki anlatıya hizmet eder |
+| AN-GEO-01 Engelin mantığı | 11:56–12:45: ustabaşı geçebiliyordu; kalas eklendi | Engel/beden ölçüsü ve geçme-geçememe sonucunu açıkça tanımla | Bir karakter geçer, diğeri durur; eylem fiziksel olarak okunur |
+| AN-CAM-01 Tepki görünürlüğü | 13:30–14:22: kamera perde yanında; yanlış kostümlü take elendi | Özneyi ve tepki verenleri aynı kadrajda planla; sahne bazlı kostüm kuralı | İki tepki görülür; kurye ceketi yalnız sokakta |
+| AN-CUT-01 Anlatı | 11:16–11:29, 14:39–15:23: olumlu röportajla zor deneyim karşıtlığı; müziksiz final | Önce A-roll ritmi; sonra B-roll ve anlamlı ses/sessizlik | Geçiş anlamı korur, finalin dramatik amacı okunur |
+| AN-COST-01 Deneme maliyeti | 07:25–07:43, 15:23–15:42: 480p taslak, 1080p final, hedefli düzenleme | Sağlayıcı desteği/bütçesi doğrulanırsa düşük çözünürlük ve tek değişken; iyi aday korunur | Harcama kayıtlı, final performansı korunmuş, onay mevcut |
+
 ## Genelleştirme
 
 Ürün reklamı: REF-01 ve MAT-01 ile ürün geometrisini/marka detayını koru; POS-01 ile perspektif, MOT-01 ile kamera/obje yolunu yönet. İnsan anlatımı: ID-01/03 yalnız izinli referanslarda; DIR-01 bakış ve performans. Mimari/3D: POS-01, MOT-01, ENG-01; ölçü ve hassasiyet gerekiyorsa deterministik 3D. Her öneri yeni projede test edilmeli.
