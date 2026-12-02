@@ -19,3 +19,7 @@ Her adımda üretilen gerçek dosya, gözlem, kullanılan araç/model ve kalan e
 ## Projeye uyarlama (zorunlu karar adımı)
 
 [AGENT-STARTER-PROMPT.md](AGENT-STARTER-PROMPT.md) yalnız örnek talimattır. Mevcut proje/brief ve kararları incele; uygun yöntem, ek gereksinimler, gerekçe ve alternatifleri belirle. Örnekteki stil öncelikleri genel öneridir; her projede aynı stil veya pilotu uygulama. Kritik bilinmeyenleri kullanıcıya sor; zaten bilinenleri tekrar sorma. Düşük riskli kararları gerekçeli varsayım olarak kaydet. Gerekirse dokuz kareye ilave storyboard kareleri oluştur. Onay kapıları değişmez.
+
+## Dört aşamalı üretim rotası
+
+2D karakter animasyonu, yeni konuşmacı açıları, kodla 3D ürün ve lansman için [STAGED-MOTION-WORKFLOW.md](STAGED-MOTION-WORKFLOW.md) oku. Staged packet doğrulayıcı mevcut plan ve onay kapılarını tamamlar, yerlerine geçmez. Önce varlık/açı/tasarım onayı; yalnız grafik/ses revizyonunda görüntüyü yeniden üretme. Gerçek hareket ve sesi ayrıca incele.
