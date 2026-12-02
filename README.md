@@ -157,3 +157,7 @@ Windows'ta yerel üretim ve iki ajan bağlantısının gerçek çalıştırma so
 ## Motion Design / Marketing Studio (isteğe bağlı)
 
 [Motion Design ajan modülü](integrations/motion-design/README.md) altı görsel anlatım stili, sıfırdan ve referanslı üretim, dokuz kare storyboard, HTML tasarım sayfası, kaynak/varlık ve kredi kontrolü, Türkçe metin QA ve mevcut kurguya devir protokolü sağlar. Çevrimdışı Python plan doğrulayıcısı ve metinsel tasarım sayfası üreticisi, örnek ve testler dahildir. Ajanlar [SKILL.md](integrations/motion-design/SKILL.md) ile başlar; bulut hesabı veya gerçek video renderı otomatik kurulmaz/başlatılmaz.
+
+## Creative Technique Atlas (opsiyonel)
+
+[Creative Technique Atlas](integrations/creative-technique-atlas/README.md) — 666 İngilizce/Türkçe çizim, animasyon, sinematografi, kurgu, renk, ışık ve ses terimi; JSON katalog, kaynak bağlantıları, sahne prompt derleyicisi ve ajan talimatları. Bağımsız modül; mevcut üretim akışını değiştirmez.
