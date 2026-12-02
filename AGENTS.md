@@ -26,3 +26,7 @@ dosyalarını oku. Kurulum tespiti için **entegrasyon klasöründe** `python sc
 ## Kamera hareketi referansı
 
 Kamera yörüngesi, hareket referansı, CamSketch, Three.js ile basit önizleme veya MAGI-2/Seedance kamera karşılaştırması istenirse önce `integrations/camera-motion/AGENTS.md`, `README.md`, `SKILL.md` ve `TEST-PLAN.md` oku. Doctor ve list salt okunurdur; kurulum/ağ erişimi, bulut yükleme ve ücretli üretim için ayrı izinler gerekir. Ana Blender ve kurgu akışını koru.
+
+## Haricî video / 3D referansları (isteğe bağlı)
+
+Kodla MP4, referanstan mekanizma/ev/dekor, Blender kamera planlama veya 3D ön-görselleştirme (previs) istenirse mevcut Blender runbook'una ek olarak `integrations/blender-higgsfield/docs/EXTERNAL-REFERENCES.md` dosyasının yalnız ilgili bölümünü oku. Kaynakları kurulu sayma; mevcut yerel araçlar yeterliyse yeni skill, MCP, bağımlılık veya bulut servisi ekleme. Ana üretim ve onay akışı değişmez.
