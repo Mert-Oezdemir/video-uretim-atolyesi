@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0.0",
+  "workflows": [
+    {
+      "id": "integration",
+      "title_tr": "Projeye entegrasyon",
+      "template_en": "Act as a senior audiovisual pipeline engineer. Read README.md, SKILL.md, catalog.json, scene.schema.json, prompts/README.md and the existing target project. Integrate the atlas as an independent module. Use stable technique IDs and JSON schema; expose search and scene compilation; map outputs to supported tool parameters only. Keep existing features intact. Add tests, document integration boundaries and report actual verified results. Target project: {{project_context}}.",
+      "required_variables": [
+        "project_context"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "art-director",
+      "title_tr": "AI sanat yönetmeni",
+      "template_en": "Act as an art director for {{project_context}}. Analyze {{story}} and {{emotion}} for {{audience}}. Select 3 distinct visual directions from the atlas, explaining style, linework, shape language, texture, shading, palette, lighting, composition, camera and audio. Use exact catalog IDs, state tradeoffs and source review status. Recommend one direction, then produce a locked style bible with visual and character continuity rules. Do not invent technique IDs or claim unsupported references.",
+      "required_variables": [
+        "project_context",
+        "story",
+        "emotion",
+        "audience"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "story-to-scenes",
+      "title_tr": "Senaryodan sahneye",
+      "template_en": "Convert {{story}} into a {{duration_seconds}}-second audiovisual plan for {{aspect_ratio}}. Break into beats with hook, development and payoff. Assign each beat a shot and duration, preserving the total. Use catalog IDs in scene.schema.json fields. Include subject, action, emotion intent, continuity and constraints. Return a JSON array conforming to the scene schema plus a separate rationale. No unverified historical claims; label fictional reconstructions.",
+      "required_variables": [
+        "story",
+        "duration_seconds",
+        "aspect_ratio"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "image-prompt",
+      "title_tr": "Görsel prompt",
+      "template_en": "Generate one production-ready English image prompt for {{subject}} in {{setting}} using {{selected_techniques}} and {{continuity}}. Specify pose, facial expression, environment, style, medium, contour, texture, color, lighting, framing and aspect ratio {{aspect_ratio}}. Favor coherent choices, avoid unsupported parameters. Return positive prompt and optional exclusions separately. Exclusions must not be appended if the model lacks negative prompting.",
+      "required_variables": [
+        "subject",
+        "setting",
+        "selected_techniques",
+        "continuity",
+        "aspect_ratio"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "image-to-video",
+      "title_tr": "Görselden videoya",
+      "template_en": "Using the authorized starting image and {{continuity}}, plan {{action}} over {{duration_seconds}} seconds. Separate subject movement, camera movement, secondary motion, environmental motion and final pose. Specify stable identity and composition; avoid contradictory camera moves, unwanted cuts or style changes. Use {{selected_techniques}}. Output a concise English motion prompt and separate constraints; verify tool capability before using controls.",
+      "required_variables": [
+        "continuity",
+        "action",
+        "duration_seconds",
+        "selected_techniques"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "character-sheet",
+      "title_tr": "Karakter referans sayfası",
+      "template_en": "Design a repeatable original character from {{subject}} for {{project_context}}. Choose shape language, proportions, linework, color and materials with atlas IDs. Describe front, profile, back and three-quarter views, expression sheet, silhouette, palette, costume and distinctive features. Lock identity attributes and separate variable pose/expression attributes. Return a model-sheet prompt and continuity checklist.",
+      "required_variables": [
+        "subject",
+        "project_context"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "camera-director",
+      "title_tr": "Kamera yönetmeni",
+      "template_en": "For {{action}} in {{setting}}, choose framing, shot size, camera angle, lens look, focus and one motivated camera path using {{selected_techniques}}. Specify starting and ending compositions, motion timing and axis of action. Distinguish camera translation from optical zoom. Output an English shot prompt and implementation notes; avoid inventing unsupported camera parameters.",
+      "required_variables": [
+        "action",
+        "setting",
+        "selected_techniques"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "color-script",
+      "title_tr": "Renk senaryosu",
+      "template_en": "Create a color script for {{story}}. For each beat specify dominant, secondary and accent colors, contrast, saturation, temperature, motivated light direction and palette transition. Use valid atlas IDs; suggest hex colors as editorial choices, not guaranteed emotion. Keep character colors consistent and check visual readability.",
+      "required_variables": [
+        "story"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "audio-director",
+      "title_tr": "Ses yönetmeni",
+      "template_en": "Design a sound plan for {{story}} and {{audio_context}}. Separate dialogue, voice-over, ambience, room tone, Foley, sound effects, music and silence. For every cue give relative onset, duration, perspective, narrative purpose and priority. Select atlas IDs and rights-cleared references. Do not claim files were generated; mix for intelligibility and verify target platform specifications.",
+      "required_variables": [
+        "story",
+        "audio_context"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "voiceover",
+      "title_tr": "Seslendirme",
+      "template_en": "Write a natural {{language}} voice-over for {{story}} within {{duration_seconds}} seconds for {{audience}}. Use pauses, emphasis and pronunciation notes. Keep claims grounded and distinguish fact from reconstruction. Deliver spoken text separately from direction and optional sound cues. Estimate timing, then verify against an actual recording.",
+      "required_variables": [
+        "language",
+        "story",
+        "duration_seconds",
+        "audience"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "music-brief",
+      "title_tr": "Film müziği brifi",
+      "template_en": "Prepare an original music brief for {{emotion}} in {{project_context}}. Specify tempo range, instrumentation, texture, harmonic tension, dynamics, cue entry/exit and dialogue space. Use relevant atlas IDs. Avoid copying an existing composition or claiming usage rights. Output a model-agnostic music prompt and a cue sheet.",
+      "required_variables": [
+        "emotion",
+        "project_context"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "editing-director",
+      "title_tr": "Kurgu yönetmeni",
+      "template_en": "Create an edit decision plan for {{story}} using {{edit_context}}. Specify shot order, start/end, transition, audio lead/lag, pacing and continuity. Select valid atlas editing IDs. Use hard cuts unless a motivated transition improves clarity. Keep total runtime consistent, captions readable and delivery requirements explicit.",
+      "required_variables": [
+        "story",
+        "edit_context"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "reference-analysis",
+      "title_tr": "Referans analizi",
+      "template_en": "Analyze only the supplied authorized reference(s): {{reference_context}}. Separate observed visual features from inferred technique names. Map line, texture, character geometry, palette, lighting, framing and motion/audio if actually available to catalog IDs. Offer alternative interpretations and confidence. Do not infer an artist's exact workflow from a still image.",
+      "required_variables": [
+        "reference_context"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "style-comparison",
+      "title_tr": "Stil A/B/C karşılaştırması",
+      "template_en": "Create three alternative image prompts for the same {{subject}}, {{setting}}, {{key_pose}}, camera framing and aspect ratio {{aspect_ratio}}. Change only art direction, palette, line and texture between variants. Include atlas IDs and anticipated emotional tradeoffs. Keep content constant so the user can evaluate style rather than subject changes.",
+      "required_variables": [
+        "subject",
+        "setting",
+        "key_pose",
+        "aspect_ratio"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "thumbnail",
+      "title_tr": "Shorts kapak tasarımı",
+      "template_en": "Create a thumbnail brief for {{story}} in {{aspect_ratio}}. Focus on one readable subject, strong emotional expression, contrast, silhouette and room for short overlay text. Use atlas IDs and provide separate artwork prompt and overlay text. Do not embed text in the generated artwork unless explicitly desired.",
+      "required_variables": [
+        "story",
+        "aspect_ratio"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "quality-review",
+      "title_tr": "Kalite ve devamlılık kontrolü",
+      "template_en": "Review {{project_context}} against {{continuity}} and the scene plan. Check identity, costume, anatomy, prop placement, screen direction, camera motion, light direction, color, temporal flicker, sound synchronization, voice intelligibility, rights and accessibility. Report observed issues, severity, exact correction prompts and retest steps. Do not claim checks performed on unavailable media.",
+      "required_variables": [
+        "project_context",
+        "continuity"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    },
+    {
+      "id": "shorts-master",
+      "title_tr": "Shorts ana üretim promptu",
+      "template_en": "Act as a complete audiovisual director for {{story}}. Plan a {{duration_seconds}}-second {{aspect_ratio}} short for {{audience}}. Use the atlas to select a coherent art direction and locked character design, break into timed beats, and return scene-schema JSON with exact IDs, plus separate image prompts, motion prompts, audio cues, edit plan, captions and thumbnail brief. State creative assumptions, source and asset rights status, unsupported tool features and QA checks. No rendering claims until output is verified.",
+      "required_variables": [
+        "story",
+        "duration_seconds",
+        "aspect_ratio",
+        "audience"
+      ],
+      "output": "planning_prompt",
+      "review_status": "editorial_template_not_model_tested"
+    }
+  ]
+}
