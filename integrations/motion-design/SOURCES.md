@@ -5,3 +5,5 @@
 - [Mevcut Blender/Higgsfield rehberi](../blender-higgsfield/README.md), [grafik şablonları](../../graphics/README.md), [ana atölye](../../README.md).
 
 Video kaynaklı yöntemler: altı stil, sıfırdan/referansla üretim, storyboard, HTML tasarım, pazar ve maliyet bilinci. Buradaki doğrulayıcı, onay kapıları, yerel rota, prompt şablonları ve kalite protokolü bu repo için özgün uyarlamadır; resmî Higgsfield skill'inin birebir kopyası değildir. Hiçbir üçüncü taraf metin paketi, video veya medya bu modüle eklenmedi.
+
+- Ek vaka: [The ONLY Guide to Motion Graphics With Fable 5.2 + Higgsfield](https://www.youtube.com/watch?v=aI3GJhX8rQs), kullanıcı transkripti; [blog](https://higgsfield.ai/de/@adilinthewildtempo/blogs/the-only-guide-to-motion-graphics-with-fable-5-2-higgsfield) içeriği erişilemedi. [Özgün dört rota ve aşama paketi](STAGED-MOTION-WORKFLOW.md): görsel önceliği, açı ve grafik ayrımı, düşük çözünürlük denemesi, kodla revizyon, kare bazlı ses. Model, fiyat, orijinal prompt ve canlı render doğrulanmadı.

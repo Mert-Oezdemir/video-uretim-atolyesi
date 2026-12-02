@@ -55,3 +55,7 @@ Bu modül yeni bir ücretli render motoru değildir. Yerel atölye araçlarıyla
 ## Örnek agent komutu ve projeye uyarlama
 
 [AGENT-STARTER-PROMPT.md](AGENT-STARTER-PROMPT.md) kopyalanabilir örnek başlangıç komutunu ve proje karar kaydı şablonunu içerir. Örnek pilot, araç ve storyboard kapsamı sabit gereksinim değildir. Ajan önce projeyi inceler, ek ihtiyaçları düşünür, önemli belirsizlikleri sorar ve düşük riskli varsayımları kaydeder. Gereksiz kurulum yapmaz; mevcut onay kapıları geçerlidir.
+
+## Dört rota: varlık → görüntü → grafik → ses
+
+[Fable 5.2 vaka uyarlaması](STAGED-MOTION-WORKFLOW.md) ve `staged_motion.py` dört üretim yoluna göre aşama sırası, kredi tavanı, görüntü kilidi ve kare numaralı ses işaretleri kontrolü ekler. `python -m unittest discover -s tests -p test_staged_motion.py -v` ile offline testleri çalıştır. Yeni render motoru veya canlı sağlayıcı entegrasyonu değildir.

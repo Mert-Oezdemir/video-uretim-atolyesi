@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "route": "talking_head",
+  "fps": 30,
+  "duration_frames": 180,
+  "budget_cap_credits": 18,
+  "stages": [
+    {
+      "id": "brief",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "source_lock",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "angle_preview",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "angle_final",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "graphics",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "audio",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "review",
+      "status": "pending",
+      "evidence": []
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "start_frame": 0,
+      "end_frame": 180,
+      "engine": "cloud",
+      "passes": [
+        {
+          "kind": "preview",
+          "provider": "example-only",
+          "model": "placeholder",
+          "height": 480,
+          "quote_credits": 2,
+          "variants": 2,
+          "max_attempts": 2
+        },
+        {
+          "kind": "final",
+          "provider": "example-only",
+          "model": "placeholder",
+          "height": 2160,
+          "quote_credits": 10,
+          "variants": 1,
+          "max_attempts": 1
+        }
+      ]
+    }
+  ],
+  "audio_cues": [
+    {
+      "id": "cue1",
+      "frame": 45,
+      "purpose": "synthetic transition marker"
+    }
+  ],
+  "revision": "initial"
+}
