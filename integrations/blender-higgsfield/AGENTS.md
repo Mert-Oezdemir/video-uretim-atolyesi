@@ -17,3 +17,7 @@ Bu dizindeki görevler için önce `AGENT-RUNBOOK.md`, `docs/VIDEO-ENVANTER.md` 
 - **Rapor:** Hangi adımlar `PASS`, `FAIL`, `BLOCKED`, `NOT_VERIFIED` açıkça göster. Eksik eklentiyi/oturumu kullanıcıya bildir.
 
 Yalnızca mevcut dosyalarla hemen denenecek örnekler: `web/index.html` ve `blender/scenes/camera_exploded.py`. Videodaki oyun, emlak sitesi, bilet seçimi gibi örnekler henüz çalışır ürün olarak kurulmuş değildir.
+
+## Üretken video ön kontrolü
+
+Üretken video veya referansla dönüşüm işlerinde önce `docs/production-knowledge/README.md`, `FAILURE-PATTERNS.md` ve `PRODUCTION-PROTOCOL.md` (aynı dizinde) üzerinden risk ID'lerini ve kalite kapılarını belirle. Gerekirse `PROMPT-PLAYBOOK.md` ile prompt ve görsel rehber hazırla; denemeleri `LEARNING-LOG.md` şablonuna göre yerelde kaydet. Önce ücretsiz yerleşim/motion blocking; ücretli üretim ve medya yükleme ancak açık onayla. Bu rehber kendi canlı render testimiz değildir; yeni sonuçları kanıtla.
