@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "title": "Sentetik editorial pilot",
+  "style": "editorial",
+  "language": "tr",
+  "aspect": "16:9",
+  "duration": 15,
+  "fps": 30,
+  "brand": {
+    "font": "Segoe UI",
+    "foreground": "#f4f5f6",
+    "background": "#101820",
+    "accent": "#6fe0c8"
+  },
+  "budget": {
+    "max_credits": 0
+  },
+  "sources": [],
+  "assets": [],
+  "scenes": [
+    {
+      "id": "s01",
+      "start": 0,
+      "end": 5,
+      "narration": "Bir fikri anlatmanın yolu, onu görünür kılmaktır.",
+      "text": "Bir fikir",
+      "visual": "Basit şekil ve başlık",
+      "motion": "Yumuşak giriş",
+      "engine": "local",
+      "source_ids": [],
+      "asset_ids": [],
+      "claims": []
+    },
+    {
+      "id": "s02",
+      "start": 5,
+      "end": 10,
+      "narration": "Önce parçaları göster, sonra aralarındaki bağı kur.",
+      "text": "Parçalar ve bağlar",
+      "visual": "Üç düğümlü kavramsal diyagram",
+      "motion": "Okların sırayla görünmesi",
+      "engine": "local",
+      "source_ids": [],
+      "asset_ids": [],
+      "claims": []
+    },
+    {
+      "id": "s03",
+      "start": 10,
+      "end": 15,
+      "narration": "Son olarak ana mesajı yeniden göster.",
+      "text": "Ana mesaj",
+      "visual": "Düğüm ve başlık",
+      "motion": "Kademeli durulma",
+      "engine": "local",
+      "source_ids": [],
+      "asset_ids": [],
+      "claims": []
+    }
+  ]
+}

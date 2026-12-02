@@ -34,3 +34,7 @@ Kodla MP4, referanstan mekanizma/ev/dekor, Blender kamera planlama veya 3D ön-g
 ## AI video üretiminde deneyimden öğrenme
 
 Üretken video, görselden videoya, karakter/ürün tutarlılığı, kamera/hareket ve VFX görevlerinde, model çağrısından önce `integrations/blender-higgsfield/docs/production-knowledge/README.md`, `FAILURE-PATTERNS.md` ve `PRODUCTION-PROTOCOL.md` (aynı dizinde) dosyalarını oku; ihtiyaca göre `PROMPT-PLAYBOOK.md` kullan. Shot planında ilgili hata ID'lerini, referans rollerini, korunacak/değişecek öğeleri ve kabul ölçütlerini yaz. Önce ücretsiz önizleme; hak, yetki, model sınırı ve maliyet doğrulanmadan bulut işlemi yapma. Başarısız aynı hipotezi körlemesine tekrarlama; `LEARNING-LOG.md` ile gözlem, değişken ve kanıtı kaydet. Kaynak vakalarını kendi testinmiş gibi sunma. Özel medya ve kişisel kayıtları yerel tut; ana onay protokolü geçerlidir.
+
+## Motion Design / Marketing Studio (isteğe bağlı)
+
+İstek editorial motion, 2D explainer, SaaS launch, konuşmacı grafik katmanı, hypermotion, mimari tanıtım, referanstan video veya 9 kare storyboard/HTML design sheet ise önce `integrations/motion-design/SKILL.md`, `AGENT-RUNBOOK.md`, `PROMPT-PLAYBOOK.md` ve `ACCEPTANCE.md` (aynı dizin) dosyalarını oku. Planı `motion_plan.py validate` ile kontrol et; metinsel HTML taslağını gerçek storyboard veya render sayma. Yerel araçları önce değerlendir; mevcut Blender/Higgsfield ve üretim bilgi kuralları, kullanıcı onayı, kredi/medya aktarımı ve ana atölye önizleme/final kapıları aynen geçerlidir.

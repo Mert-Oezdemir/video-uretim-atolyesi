@@ -1,0 +1,17 @@
+---
+name: motion-design
+description: Plan and produce source-grounded motion graphics, editorial explainers, 2D explainers, launch videos, talking-head overlays, hypermotion ads and architectural previews with the Video Üretim Atölyesi workflow. Use for Higgsfield Marketing Studio, reference-to-video, nine-frame storyboard and HTML design sheets.
+---
+
+# Motion Design
+
+Kök AGENTS.md kuralları önceliklidir. Bu dosyayı okuduktan sonra aynı dizindeki AGENT-RUNBOOK.md, PROMPT-PLAYBOOK.md, ACCEPTANCE.md dosyalarını oku. Üretken video gerekiyorsa komşu blender-higgsfield üretim bilgi protokolünü de oku.
+
+1. Amacı, hedef kitleyi, dili, süreyi, oranı, yayın platformunu, kaynakları, varlık haklarını ve bütçeyi belirle. Eksikleri varsayım olarak işaretle. Öncelik: editorial / 2D / konuşmacı grafikleri; görev gerektiriyorsa diğer stiller.
+2. Araştırmayı senaryodan ayır; her doğrulanabilir sayı ve iddiaya kaynak ID'si ver. Astroloji/sembolik yorum gibi içerikleri yorum olarak sun, kanıtlanmış fiziksel/medikal gerçek gibi anlatma.
+3. Sahne planını örnek JSON sözleşmesine göre yaz, motion_plan.py validate ile kontrol et. Tasarım sayfasını oluştur; 9 gerçek görsel storyboard karesi hazırla, önizlemeyi incelet.
+4. Yerel araçları önce keşfet; mevcut HyperFrames, Blender ve atölye araçlarını kullan. Tam metin, sayı, logo ve grafik için deterministik katman seç. Ücretli üretim/haricî medya transferi, hesap yetkisi ve maliyet açıkça onaylanmadan yapılmaz.
+5. Onaylı kesimin zamanına göre klip ve katmanları üret. Hata varsa sadece gerekli sahneyi revize et; görev ID'sini kontrol etmeden yeniden ücretli çağrı yapma.
+6. ACCEPTANCE.md ile QA; ana atölye önizlemesi, onay, final, paket. Açık yayın talimatı olmadan yayınlama.
+
+Her adımda üretilen gerçek dosya, gözlem, kullanılan araç/model ve kalan engelleri raporla. Bir prompt veya storyboard tamamlanmış video değildir.

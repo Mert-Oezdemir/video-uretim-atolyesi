@@ -153,3 +153,7 @@ Windows'ta yerel üretim ve iki ajan bağlantısının gerçek çalıştırma so
 ## AI video üretim bilgisi — hatayı önleme
 
 [Üretim bilgi kütüphanesi](integrations/blender-higgsfield/docs/production-knowledge/README.md), AI vs VFX: Round Three eğitiminden çıkarılan hata örüntülerini, önleyici kuralları, referans/prompt şablonlarını, kalite kapılarını ve deneyim kayıt sistemini içerir. Üretken video, ürün reklamı, karakter, kamera, hareket ve VFX işlerinde **üretimden önce** ilgili kategoriyi oku. Kaynak gözlemleri ile kendi doğrulanmış testlerini ayır; bu rehber otomatik üretim veya hatasızlık garantisi değildir.
+
+## Motion Design / Marketing Studio (isteğe bağlı)
+
+[Motion Design ajan modülü](integrations/motion-design/README.md) altı görsel anlatım stili, sıfırdan ve referanslı üretim, dokuz kare storyboard, HTML tasarım sayfası, kaynak/varlık ve kredi kontrolü, Türkçe metin QA ve mevcut kurguya devir protokolü sağlar. Çevrimdışı Python plan doğrulayıcısı ve metinsel tasarım sayfası üreticisi, örnek ve testler dahildir. Ajanlar [SKILL.md](integrations/motion-design/SKILL.md) ile başlar; bulut hesabı veya gerçek video renderı otomatik kurulmaz/başlatılmaz.
