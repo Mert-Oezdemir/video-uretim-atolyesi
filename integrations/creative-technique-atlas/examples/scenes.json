@@ -1,0 +1,129 @@
+[
+  {
+    "scene_id": "historical-rescue",
+    "subject": "A fictional mine worker holding a lantern in a dark abandoned tunnel",
+    "action": "The worker hears a distant voice, looks toward the tunnel, and cautiously steps forward",
+    "duration_seconds": 6,
+    "aspect_ratio": "9:16",
+    "visual_ids": [
+      "illustration_style.cinematic-2d-illustration",
+      "illustration_style.textured-cartoon",
+      "line_texture.variable-line-weight",
+      "shading_render.cel-shading",
+      "lighting.rim-light",
+      "lighting.low-key-lighting",
+      "color.teal-and-orange",
+      "shot_size.medium-close-up",
+      "composition.negative-space"
+    ],
+    "motion_ids": [
+      "camera_movement.dolly-in",
+      "animation_principle.anticipation",
+      "animation_principle.slow-in-and-slow-out"
+    ],
+    "audio_ids": [
+      "sound_story.room-tone",
+      "sound_story.foley",
+      "sound_story.sound-perspective",
+      "music.underscore"
+    ],
+    "editing_ids": [
+      "editing.hard-cut"
+    ],
+    "continuity": "Preserve worker identity, coat, lantern hand, location and lighting direction.",
+    "constraints": [
+      "No overlay text in generated frame",
+      "No sudden camera reversal"
+    ],
+    "emotion_intent": "Suspense, determination, uncertainty"
+  },
+  {
+    "scene_id": "tender-memory",
+    "subject": "A fictional elderly person holding an old letter at a kitchen window",
+    "action": "They unfold the letter and smile gently",
+    "duration_seconds": 7,
+    "aspect_ratio": "9:16",
+    "visual_ids": [
+      "medium.watercolor",
+      "illustration_style.storybook-illustration",
+      "color.pastel-palette",
+      "lighting.soft-light",
+      "lighting.golden-hour",
+      "shot_size.close-up",
+      "character_design.round-shapes"
+    ],
+    "motion_ids": [
+      "camera_movement.static-shot",
+      "animation_principle.secondary-action"
+    ],
+    "audio_ids": [
+      "sound_story.foley",
+      "sound_story.ambience",
+      "music.minimalist-score"
+    ],
+    "editing_ids": [
+      "editing.l-cut"
+    ],
+    "continuity": "Keep hand position, letter and clothing consistent.",
+    "constraints": [
+      "Avoid over-dramatic music"
+    ],
+    "emotion_intent": "Nostalgia, warmth"
+  },
+  {
+    "scene_id": "noir-mystery",
+    "subject": "A fictional detective outside a closed shop at night",
+    "action": "The detective notices an envelope beneath the door",
+    "duration_seconds": 5,
+    "aspect_ratio": "9:16",
+    "visual_ids": [
+      "illustration_style.noir-illustration",
+      "line_texture.cross-hatching",
+      "color.achromatic-palette",
+      "lighting.chiaroscuro",
+      "shot_size.insert-shot"
+    ],
+    "motion_ids": [
+      "camera_movement.tilt",
+      "lens_focus.rack-focus"
+    ],
+    "audio_ids": [
+      "sound_story.off-screen-sound",
+      "sound_story.sound-motif",
+      "sound_story.silence"
+    ],
+    "editing_ids": [
+      "editing.match-on-action"
+    ],
+    "continuity": "Maintain envelope placement and wet street geography.",
+    "emotion_intent": "Mystery and suspicion"
+  },
+  {
+    "scene_id": "science-explainer",
+    "subject": "A simplified diagram of a seed germinating in soil",
+    "action": "Show roots growing downward and a shoot emerging above ground",
+    "duration_seconds": 8,
+    "aspect_ratio": "16:9",
+    "visual_ids": [
+      "illustration_style.flat-vector",
+      "illustration_style.scientific-illustration",
+      "composition.layered-composition",
+      "color.analogous-palette",
+      "lighting.high-key-lighting"
+    ],
+    "motion_ids": [
+      "animation_method.motion-graphics",
+      "animation_principle.easing",
+      "camera_movement.static-shot"
+    ],
+    "audio_ids": [
+      "sound_story.voice-over",
+      "music.underscore",
+      "audio_record_mix.ducking"
+    ],
+    "editing_ids": [
+      "editing.dissolve"
+    ],
+    "emotion_intent": "Clarity and curiosity"
+  }
+]
