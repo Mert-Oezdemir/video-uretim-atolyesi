@@ -1,0 +1,636 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "Reusable model-agnostic prompts, not vendor commands or validated render results.",
+  "variables": "Double-brace placeholders must be filled with project values before use.",
+  "presets": [
+    {
+      "id": "cinematic-textured-2d",
+      "name_tr": "Sinematik dokulu 2B",
+      "intent_en": "historical, suspense, true stories",
+      "visual_ids": [
+        "illustration_style.cinematic-2d-illustration",
+        "illustration_style.textured-cartoon",
+        "line_texture.variable-line-weight",
+        "shading_render.cel-shading",
+        "character_design.exaggerated-proportions",
+        "color.teal-and-orange",
+        "lighting.rim-light",
+        "shot_size.medium-close-up"
+      ],
+      "motion_ids": [
+        "camera_movement.dolly-in",
+        "animation_principle.anticipation"
+      ],
+      "audio_ids": [
+        "sound_story.ambience",
+        "sound_story.foley",
+        "music.underscore"
+      ],
+      "editing_ids": [
+        "editing.hard-cut"
+      ],
+      "style_note_en": "Organic drawn contours, tactile grain, expressive facial features; avoid glossy 3D.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Cinematic 2D Illustration: drawn characters with dramatic staging and film-like light; Textured Cartoon: simplified figures with visible paper or brush texture; Variable Line Weight: thicker and thinner lines shaping depth; Cel Shading: discrete hard-edged light and shadow bands; Exaggerated Proportions: selectively enlarge features for expression; Teal and Orange: cool blue-green tones opposed by warm orange; Rim Light: bright outline separating subject from background; Medium Close-up: frame chest and head. Organic drawn contours, tactile grain, expressive facial features; avoid glossy 3D. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Dolly In: translate camera toward subject; Anticipation: show preparation before the primary action. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Ambience: continuous environmental sound bed; Foley: perform synchronized everyday action sounds; Underscore: music supporting scene without dominating speech. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Hard Cut: switch directly between shots. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "noir-mystery",
+      "name_tr": "Noir gizem",
+      "intent_en": "mystery, distrust",
+      "visual_ids": [
+        "illustration_style.noir-illustration",
+        "line_texture.cross-hatching",
+        "color.achromatic-palette",
+        "lighting.chiaroscuro",
+        "shot_size.close-up"
+      ],
+      "motion_ids": [
+        "camera_movement.dolly-in"
+      ],
+      "audio_ids": [
+        "sound_story.off-screen-sound",
+        "sound_story.room-tone"
+      ],
+      "editing_ids": [
+        "editing.l-cut"
+      ],
+      "style_note_en": "Deep blacks, readable silhouette, isolated pools of light.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Noir Illustration: shadow-driven mystery composition; Cross-hatching: intersecting lines forming tonal values; Achromatic Palette: neutral black white and gray values; Chiaroscuro: dramatic contrast modeling volume; Close-up: face or object dominates frame. Deep blacks, readable silhouette, isolated pools of light. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Dolly In: translate camera toward subject. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Off-screen Sound: story-world sound outside framing; Room Tone: record quiet acoustic character of location. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. L-cut: outgoing audio continues after picture cut. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "watercolor-memory",
+      "name_tr": "Suluboya anı",
+      "intent_en": "nostalgia, tenderness",
+      "visual_ids": [
+        "medium.watercolor",
+        "illustration_style.storybook-illustration",
+        "color.pastel-palette",
+        "lighting.soft-light",
+        "shot_size.close-up"
+      ],
+      "motion_ids": [
+        "camera_movement.static-shot",
+        "animation_principle.secondary-action"
+      ],
+      "audio_ids": [
+        "sound_story.ambience",
+        "music.minimalist-score"
+      ],
+      "editing_ids": [
+        "editing.dissolve"
+      ],
+      "style_note_en": "Translucent pigment, paper texture, gentle emotional expression.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Watercolor: transparent washes and visible paper; Storybook Illustration: readable narrative scenes with expressive characters; Pastel Palette: light softened hues; Soft Light: large apparent source producing gradual shadows; Close-up: face or object dominates frame. Translucent pigment, paper texture, gentle emotional expression. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Static Shot: lock camera position and orientation; Secondary Action: support main action with subsidiary movement. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Ambience: continuous environmental sound bed; Minimalist Score: repeated restrained musical patterns. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Dissolve: gradually blend outgoing and incoming images. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "graphic-novel-drama",
+      "name_tr": "Grafik roman dramı",
+      "intent_en": "conflict, consequences",
+      "visual_ids": [
+        "illustration_style.graphic-novel",
+        "line_texture.thick-outlines",
+        "line_texture.cross-hatching",
+        "lighting.low-key-lighting",
+        "color.muted-palette",
+        "shot_size.medium-shot"
+      ],
+      "motion_ids": [
+        "camera_movement.tracking-shot"
+      ],
+      "audio_ids": [
+        "sound_story.foley",
+        "sound_story.impact"
+      ],
+      "editing_ids": [
+        "editing.match-on-action"
+      ],
+      "style_note_en": "Strong silhouette and restrained ink texture.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Graphic Novel: sequential illustrated storytelling with diverse drawing styles; Thick Outlines: strong silhouette-defining borders; Cross-hatching: intersecting lines forming tonal values; Low-key Lighting: shadow-dominant image with strong contrast; Muted Palette: reduced chroma and restrained hues; Medium Shot: frame waist to head. Strong silhouette and restrained ink texture. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Tracking Shot: translate camera along subject or action. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Foley: perform synchronized everyday action sounds; Impact: brief forceful synchronized accent. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Match on Action: continue action across shot change. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "painterly-epic",
+      "name_tr": "Resimsel epik",
+      "intent_en": "awe, determination",
+      "visual_ids": [
+        "illustration_style.stylized-painterly",
+        "medium.digital-painting",
+        "lighting.volumetric-light",
+        "color.complementary-palette",
+        "shot_size.wide-shot"
+      ],
+      "motion_ids": [
+        "camera_movement.crane-shot"
+      ],
+      "audio_ids": [
+        "music.orchestral-score",
+        "sound_story.ambience"
+      ],
+      "editing_ids": [
+        "editing.hard-cut"
+      ],
+      "style_note_en": "Readable layered space, visible brushwork, coherent light direction.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Stylized Painterly: simplified forms rendered with visible painted surfaces; Digital Painting: paint-like rendering using digital brushes; Volumetric Light: visible rays through scattering atmosphere; Complementary Palette: opposed hues for contrast; Wide Shot: show full subject and surrounding environment. Readable layered space, visible brushwork, coherent light direction. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Crane Shot: raise or sweep camera on crane. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Orchestral Score: orchestral instrumental palette; Ambience: continuous environmental sound bed. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Hard Cut: switch directly between shots. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "retro-pulp",
+      "name_tr": "Retro macera",
+      "intent_en": "adventure, curiosity",
+      "visual_ids": [
+        "illustration_style.retro-pulp-illustration",
+        "line_texture.halftone",
+        "color.warm-palette",
+        "lighting.hard-light",
+        "shot_size.cowboy-shot"
+      ],
+      "motion_ids": [
+        "camera_movement.pan"
+      ],
+      "audio_ids": [
+        "music.percussive-score",
+        "sound_story.foley"
+      ],
+      "editing_ids": [
+        "editing.match-cut"
+      ],
+      "style_note_en": "Vintage print texture, strong readable pose.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Retro Pulp Illustration: painterly adventure-magazine drama and bold contrasts; Halftone: regular dot patterns simulating tonal variation; Warm Palette: red orange and yellow emphasis; Hard Light: small apparent source producing sharp shadows; Cowboy Shot: frame mid-thigh to head. Vintage print texture, strong readable pose. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Pan: rotate camera horizontally without translation. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Percussive Score: rhythm-driven percussive musical texture; Foley: perform synchronized everyday action sounds. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Match Cut: connect shots through similar visual or conceptual elements. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "rubber-hose-comedy",
+      "name_tr": "Retro komedi",
+      "intent_en": "humor, surprise",
+      "visual_ids": [
+        "illustration_style.rubber-hose-cartoon",
+        "color.high-saturation",
+        "line_texture.clean-linework",
+        "shot_size.full-shot"
+      ],
+      "motion_ids": [
+        "animation_principle.squash-and-stretch",
+        "animation_principle.exaggeration",
+        "camera_movement.static-shot"
+      ],
+      "audio_ids": [
+        "sound_story.foley",
+        "music.mickey-mousing"
+      ],
+      "editing_ids": [
+        "editing.jump-cut"
+      ],
+      "style_note_en": "Elastic pose and readable timing; keep limbs consistent.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Rubber Hose Cartoon: rounded limbs bending without rigid joints; High Saturation: strong vivid color; Clean Linework: smooth controlled contours; Full Shot: frame complete body head to feet. Elastic pose and readable timing; keep limbs consistent. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Squash and Stretch: deform shape while suggesting conserved volume; Exaggeration: amplify action or pose for readability; Static Shot: lock camera position and orientation. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Foley: perform synchronized everyday action sounds; Mickey Mousing: synchronize musical accents closely to action. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Jump Cut: visible discontinuity in otherwise related framing. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "flat-science",
+      "name_tr": "Düz vektör bilim",
+      "intent_en": "clarity, learning",
+      "visual_ids": [
+        "illustration_style.flat-vector",
+        "illustration_style.scientific-illustration",
+        "color.analogous-palette",
+        "composition.layered-composition"
+      ],
+      "motion_ids": [
+        "animation_method.motion-graphics",
+        "animation_principle.easing"
+      ],
+      "audio_ids": [
+        "sound_story.voice-over",
+        "audio_record_mix.ducking"
+      ],
+      "editing_ids": [
+        "editing.dissolve"
+      ],
+      "style_note_en": "Prioritize accurate diagram and uncluttered hierarchy.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Flat Vector: clean shape edges and broad flat fills; Scientific Illustration: accurate explanatory anatomy or structures; Analogous Palette: neighboring hues on a color wheel; Layered Composition: separate foreground, middle ground and background. Prioritize accurate diagram and uncluttered hierarchy. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Motion Graphics: animate graphic elements and typography; Easing: shape interpolation speed. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Voice-over: spoken narration over imagery; Ducking: reduce background when priority signal occurs. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Dissolve: gradually blend outgoing and incoming images. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "surreal-unease",
+      "name_tr": "Sürreal gerilim",
+      "intent_en": "uncertainty, unease",
+      "visual_ids": [
+        "illustration_style.dark-surrealism",
+        "color.muted-palette",
+        "lighting.underlighting",
+        "composition.negative-space",
+        "shot_size.wide-shot"
+      ],
+      "motion_ids": [
+        "camera_movement.dolly-out"
+      ],
+      "audio_ids": [
+        "sound_story.drone",
+        "sound_story.subjective-sound"
+      ],
+      "editing_ids": [
+        "editing.hard-cut"
+      ],
+      "style_note_en": "Use spatial oddities and restrained atmosphere; avoid random morphing.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Dark Surrealism: unsettling dreamlike transformations; Muted Palette: reduced chroma and restrained hues; Underlighting: light from below; Negative Space: leave intentional empty space around subject; Wide Shot: show full subject and surrounding environment. Use spatial oddities and restrained atmosphere; avoid random morphing. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Dolly Out: translate camera away from subject. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Drone: sustained harmonic or textural bed; Subjective Sound: represent character's altered hearing or perception. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Hard Cut: switch directly between shots. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "clay-stop-motion",
+      "name_tr": "Kil animasyonu",
+      "intent_en": "playfulness, warmth",
+      "visual_ids": [
+        "character_design.round-shapes",
+        "lighting.soft-light",
+        "color.warm-palette",
+        "shot_size.medium-shot"
+      ],
+      "motion_ids": [
+        "animation_method.claymation",
+        "animation_method.on-twos",
+        "camera_movement.static-shot"
+      ],
+      "audio_ids": [
+        "sound_story.foley",
+        "music.underscore"
+      ],
+      "editing_ids": [
+        "editing.hard-cut"
+      ],
+      "style_note_en": "Tactile clay surfaces, miniature set, discrete poses.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Round Shapes: soft curved silhouette; often gentle or playful; Soft Light: large apparent source producing gradual shadows; Warm Palette: red orange and yellow emphasis; Medium Shot: frame waist to head. Tactile clay surfaces, miniature set, discrete poses. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Claymation: pose malleable clay characters between exposures; On Twos: hold each drawing for two output frames; Static Shot: lock camera position and orientation. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Foley: perform synchronized everyday action sounds; Underscore: music supporting scene without dominating speech. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Hard Cut: switch directly between shots. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "paper-cut-story",
+      "name_tr": "Katmanlı kâğıt",
+      "intent_en": "wonder, folklore",
+      "visual_ids": [
+        "illustration_style.paper-cut-illustration",
+        "composition.layered-composition",
+        "color.analogous-palette",
+        "lighting.soft-light"
+      ],
+      "motion_ids": [
+        "animation_method.cutout-animation",
+        "animation_method.2-5d-parallax"
+      ],
+      "audio_ids": [
+        "sound_story.ambience",
+        "music.minimalist-score"
+      ],
+      "editing_ids": [
+        "editing.dissolve"
+      ],
+      "style_note_en": "Layered cut edges, limited depth, clean silhouettes.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Paper Cut Illustration: layered cut shapes and paper edges; Layered Composition: separate foreground, middle ground and background; Analogous Palette: neighboring hues on a color wheel; Soft Light: large apparent source producing gradual shadows. Layered cut edges, limited depth, clean silhouettes. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Cutout Animation: articulated flat character pieces; 2.5D Parallax: separate image planes moving at different apparent depths. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Ambience: continuous environmental sound bed; Minimalist Score: repeated restrained musical patterns. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Dissolve: gradually blend outgoing and incoming images. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "anime-emotion",
+      "name_tr": "Anime duygusal",
+      "intent_en": "hope, longing",
+      "visual_ids": [
+        "illustration_style.anime",
+        "shading_render.cel-shading",
+        "lighting.golden-hour",
+        "shot_size.medium-close-up",
+        "color.warm-palette"
+      ],
+      "motion_ids": [
+        "camera_movement.dolly-in",
+        "animation_principle.slow-in-and-slow-out"
+      ],
+      "audio_ids": [
+        "sound_story.ambience",
+        "music.underscore"
+      ],
+      "editing_ids": [
+        "editing.l-cut"
+      ],
+      "style_note_en": "Expressive eyes and restrained motion, consistent model sheet.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Anime: Japanese animation traditions; many distinct looks; Cel Shading: discrete hard-edged light and shadow bands; Golden Hour: low warm sunlight near sunrise or sunset; Medium Close-up: frame chest and head; Warm Palette: red orange and yellow emphasis. Expressive eyes and restrained motion, consistent model sheet. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Dolly In: translate camera toward subject; Slow In and Slow Out: accelerate and decelerate around key poses. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Ambience: continuous environmental sound bed; Underscore: music supporting scene without dominating speech. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. L-cut: outgoing audio continues after picture cut. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "documentary-realism",
+      "name_tr": "Belgesel gerçekçiliği",
+      "intent_en": "credibility, observation",
+      "visual_ids": [
+        "illustration_style.semi-realistic-illustration",
+        "lighting.available-light",
+        "camera_angle.eye-level",
+        "shot_size.medium-shot",
+        "color.muted-palette"
+      ],
+      "motion_ids": [
+        "camera_movement.handheld"
+      ],
+      "audio_ids": [
+        "sound_story.room-tone",
+        "sound_story.dialogue"
+      ],
+      "editing_ids": [
+        "editing.hard-cut"
+      ],
+      "style_note_en": "Natural lighting and proportion; distinguish illustration from archival footage.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Semi-realistic Illustration: plausible anatomy with selective stylization; Available Light: use illumination already in environment; Eye Level: camera near subject eye height; Medium Shot: frame waist to head; Muted Palette: reduced chroma and restrained hues. Natural lighting and proportion; distinguish illustration from archival footage. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Handheld: controlled or natural operator movement. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Room Tone: record quiet acoustic character of location; Dialogue: spoken interaction between characters. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Hard Cut: switch directly between shots. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "woodcut-history",
+      "name_tr": "Ağaç baskı tarih",
+      "intent_en": "history, austerity",
+      "visual_ids": [
+        "medium.woodcut",
+        "line_texture.hatching",
+        "color.achromatic-palette",
+        "composition.diagonal-composition"
+      ],
+      "motion_ids": [
+        "camera_movement.static-shot",
+        "animation_method.2-5d-parallax"
+      ],
+      "audio_ids": [
+        "sound_story.ambience",
+        "music.minimalist-score"
+      ],
+      "editing_ids": [
+        "editing.dissolve"
+      ],
+      "style_note_en": "Carved relief marks, paper surface, high-contrast readable design.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Woodcut: carved relief-print shapes and grain; Hatching: parallel strokes forming tone; Achromatic Palette: neutral black white and gray values; Diagonal Composition: arrange major elements along diagonals. Carved relief marks, paper surface, high-contrast readable design. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Static Shot: lock camera position and orientation; 2.5D Parallax: separate image planes moving at different apparent depths. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Ambience: continuous environmental sound bed; Minimalist Score: repeated restrained musical patterns. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Dissolve: gradually blend outgoing and incoming images. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "art-deco-mystery",
+      "name_tr": "Art Deco gizem",
+      "intent_en": "elegance, mystery",
+      "visual_ids": [
+        "art_movement.art-deco",
+        "composition.symmetrical-composition",
+        "color.complementary-palette",
+        "lighting.low-key-lighting"
+      ],
+      "motion_ids": [
+        "camera_movement.dolly-in"
+      ],
+      "audio_ids": [
+        "music.underscore",
+        "sound_story.ambience"
+      ],
+      "editing_ids": [
+        "editing.match-cut"
+      ],
+      "style_note_en": "Streamlined geometry, elegant symmetry, clean ornamental details.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Art Deco: streamlined geometry and luxurious symmetry; Symmetrical Composition: balance mirrored elements around an axis; Complementary Palette: opposed hues for contrast; Low-key Lighting: shadow-dominant image with strong contrast. Streamlined geometry, elegant symmetry, clean ornamental details. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Dolly In: translate camera toward subject. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Underscore: music supporting scene without dominating speech; Ambience: continuous environmental sound bed. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Match Cut: connect shots through similar visual or conceptual elements. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "isometric-explainer",
+      "name_tr": "İzometrik anlatım",
+      "intent_en": "clarity, systems",
+      "visual_ids": [
+        "illustration_style.isometric-illustration",
+        "composition.isometric-projection",
+        "color.analogous-palette",
+        "shading_render.flat-shading"
+      ],
+      "motion_ids": [
+        "animation_method.motion-graphics",
+        "camera_movement.static-shot"
+      ],
+      "audio_ids": [
+        "sound_story.voice-over",
+        "audio_record_mix.ducking"
+      ],
+      "editing_ids": [
+        "editing.hard-cut"
+      ],
+      "style_note_en": "Maintain parallel axes and consistent scale.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Isometric Illustration: parallel axes and consistent dimensional scale; Isometric Projection: equal axial foreshortening; Analogous Palette: neighboring hues on a color wheel; Flat Shading: uniform surface or polygon shading. Maintain parallel axes and consistent scale. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Motion Graphics: animate graphic elements and typography; Static Shot: lock camera position and orientation. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Voice-over: spoken narration over imagery; Ducking: reduce background when priority signal occurs. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Hard Cut: switch directly between shots. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "pixel-adventure",
+      "name_tr": "Piksel macera",
+      "intent_en": "nostalgia, playful",
+      "visual_ids": [
+        "illustration_style.pixel-art",
+        "color.high-saturation",
+        "line_texture.dithering"
+      ],
+      "motion_ids": [
+        "animation_method.frame-by-frame-animation",
+        "camera_movement.tracking-shot"
+      ],
+      "audio_ids": [
+        "sound_story.foley",
+        "music.underscore"
+      ],
+      "editing_ids": [
+        "editing.hard-cut"
+      ],
+      "style_note_en": "Consistent pixel grid, avoid subpixel blur.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Pixel Art: deliberately placed visible pixel grid; High Saturation: strong vivid color; Dithering: pixel pattern simulating intermediate color. Consistent pixel grid, avoid subpixel blur. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Frame-by-frame Animation: draw or construct successive frames; Tracking Shot: translate camera along subject or action. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Foley: perform synchronized everyday action sounds; Underscore: music supporting scene without dominating speech. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Hard Cut: switch directly between shots. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "quiet-intimacy",
+      "name_tr": "Sessiz yakınlık",
+      "intent_en": "empathy, grief",
+      "visual_ids": [
+        "illustration_style.semi-realistic-illustration",
+        "lighting.soft-light",
+        "color.desaturation",
+        "shot_size.close-up",
+        "lens_focus.shallow-depth-of-field"
+      ],
+      "motion_ids": [
+        "camera_movement.static-shot"
+      ],
+      "audio_ids": [
+        "sound_story.room-tone",
+        "sound_story.silence"
+      ],
+      "editing_ids": [
+        "editing.l-cut"
+      ],
+      "style_note_en": "Small gestures, unforced expression, allow silence.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Semi-realistic Illustration: plausible anatomy with selective stylization; Soft Light: large apparent source producing gradual shadows; Desaturation: reduce chroma toward neutrals; Close-up: face or object dominates frame; Shallow Depth of Field: narrow band of acceptable sharpness. Small gestures, unforced expression, allow silence. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Static Shot: lock camera position and orientation. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Room Tone: record quiet acoustic character of location; Silence: deliberate absence or reduction of sound. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. L-cut: outgoing audio continues after picture cut. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "dynamic-hero",
+      "name_tr": "Dinamik kahramanlık",
+      "intent_en": "resolve, courage",
+      "visual_ids": [
+        "illustration_style.cinematic-2d-illustration",
+        "character_design.heroic-proportions",
+        "camera_angle.low-angle",
+        "lighting.rim-light",
+        "composition.diagonal-composition"
+      ],
+      "motion_ids": [
+        "camera_movement.arc-shot",
+        "animation_principle.anticipation"
+      ],
+      "audio_ids": [
+        "music.hybrid-score",
+        "sound_story.foley"
+      ],
+      "editing_ids": [
+        "editing.match-on-action"
+      ],
+      "style_note_en": "Strong silhouette and motivated movement; avoid excessive visual noise.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Cinematic 2D Illustration: drawn characters with dramatic staging and film-like light; Heroic Proportions: emphasized stature and confident posture; Low Angle: camera looks upward at subject; Rim Light: bright outline separating subject from background; Diagonal Composition: arrange major elements along diagonals. Strong silhouette and motivated movement; avoid excessive visual noise. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Arc Shot: camera travels along partial circle around subject; Anticipation: show preparation before the primary action. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Hybrid Score: combine acoustic orchestral and electronic materials; Foley: perform synchronized everyday action sounds. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Match on Action: continue action across shot change. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    },
+    {
+      "id": "neon-future",
+      "name_tr": "Neon gelecek",
+      "intent_en": "wonder, alienation",
+      "visual_ids": [
+        "illustration_style.cyberpunk",
+        "lighting.neon-lighting",
+        "color.complementary-palette",
+        "lens_focus.bokeh",
+        "shot_size.wide-shot"
+      ],
+      "motion_ids": [
+        "camera_movement.tracking-shot"
+      ],
+      "audio_ids": [
+        "sound_story.soundscape",
+        "music.ambient-music"
+      ],
+      "editing_ids": [
+        "editing.hard-cut"
+      ],
+      "style_note_en": "Readable neon reflections and controlled highlights.",
+      "templates": {
+        "image": "{{subject}}, {{setting}}, {{key_pose}}. Cyberpunk: high-tech urban dystopian imagery; Neon Lighting: colored luminous accents and spill; Complementary Palette: opposed hues for contrast; Bokeh: out-of-focus highlight and blur character; Wide Shot: show full subject and surrounding environment. Readable neon reflections and controlled highlights. Preserve {{continuity}}. Aspect ratio {{aspect_ratio}}.",
+        "motion": "{{action}} over {{duration_seconds}} seconds. Tracking Shot: translate camera along subject or action. Preserve character, objects and screen direction; end at {{end_state}}.",
+        "audio": "{{audio_context}}. Soundscape: layer environmental and designed sounds; Ambient Music: atmospheric sustained sound with limited foreground rhythm. Respect dialogue intelligibility and intended timing; use only authorized audio.",
+        "edit": "{{edit_context}}. Hard Cut: switch directly between shots. Maintain spatial and audio continuity.",
+        "negative": "Avoid unintended identity changes, costume drift, flicker, duplicate elements, unmotivated camera jumps, accidental text and watermarks. {{extra_exclusions}}"
+      },
+      "review_status": "editorial_prompt_recipe_not_render_tested"
+    }
+  ]
+}
