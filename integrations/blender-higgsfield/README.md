@@ -91,3 +91,7 @@ Yüksek çözünürlüklü render için `--quality final` kullan. Betik ayrıca 
 Blender'ın [resmî MCP açıklaması](https://www.blender.org/lab/mcp-server/) AI tarafından oluşturulan Python'un dosyalara erişebileceği uyarısını yapar. Güvenmediğin betikleri çalıştırma; ayrı kullanıcı profili veya sanal makine kullan. Haricî kaynakları bu depoya lisanssız kopyalamıyoruz; kendi kaynaklarından çekiyoruz. Mevcut ana video atölyesi akışı değiştirilmedi.
 
 Kaynaklar: [resmî Blender MCP](https://projects.blender.org/lab/blender_mcp/wiki/Setup) · [topluluk MCP](https://github.com/ahujasid/mcp-for-blender) · [Codex MCP](https://learn.chatgpt.com/docs/extend/mcp) · [Higgsfield MCP](https://higgsfield.ai/mcp).
+
+## AI video: hata önleme ve öğrenim kütüphanesi
+
+[Production Knowledge](docs/production-knowledge/README.md) — karakter kimliği, gerçekçi materyal, konum/ölçek, odak, hareket fiziği, kamera ve efekt sürekliliği. Vaka dersleri, ön üretim protokolü, prompt şablonları ve deneyim kaydı içerir. Bu modül mevcut kurulum veya render kodunu değiştirmez; ajanların üretim öncesi referansıdır.
