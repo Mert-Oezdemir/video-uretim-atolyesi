@@ -76,3 +76,20 @@ Edit anchor [A-roll cue / B-roll insert / return]; sound [dialogue/ambience/sile
 **Örnek alt metin:** A character says that everything is fine, but wants the interviewer to believe it more than they believe it themselves. They glance toward the interviewer to check the reaction, hesitate before the final phrase, and try to maintain a polite expression. Keep the line unchanged. Choose voice after reviewing performance.
 
 **Önizleme:** Önce ücretsiz animatik veya still; bulut izni varsa modelin desteklediği en küçük test. Adayı seçmeden ses değiştirme veya final render yapma. Aynı take yükseltme desteğini doğrula; yoksa yeni aday olarak değerlendir.
+
+## Üretim moduna göre prompt sadeleştirme (resmî rehberlerden)
+
+**BELGE / ÖNERİ — yerel test NOT_VERIFIED.** Aşağıdaki kurallar Runway Gen-4.5 ve Google Gemini Omni/Veo rehberlerinden uyarlanmıştır (erişim: 2026-12-03); diğer motorlarda davranış ve parametre desteği ayrıca kontrol edilir. Yukarıdaki ayrıntılı shot planı ajan içindir; tamamını üretim modeline göndermek zorunlu değildir.
+
+| Durum | Uygulanacak kural ve kontrol |
+|---|---|
+| Image-to-video | Net, kusursuz başlangıç karesi kullan; görüntüde zaten bulunan dekor/ışık/kimliği tekrar uzun uzun anlatma. Öznenin, kameranın ve çevrenin hareketinden gerekli olanları kısa tarif et. Görsel dönüşüm veya yeni öğe gerekiyorsa onu açıkça belirt. |
+| Text-to-video | Görsel tarif ve hareketi birlikte yaz. Kısa klibi tek sahne/ana olay etrafında kur. |
+| Hareket ters çıkıyor | Başlangıç görselindeki hareket bulanıklığı, toz ve dinamik poz gibi ipuçlarını incele; istenen sabitlikle çelişiyorsa önce görseli düzelt. |
+| İstenmeyen kesme | Bir klibe fazla eylem yüklenmiş mi kontrol et; gerekirse eylemi böl veya onaylı süreyi değiştir. Tek kesintisiz çekim istediğini açıkça belirt. |
+| Negatif talimat | Runway için istenen durumu olumlu cümleyle tarif et. Veo'nun desteklenen negatif alanında dışlanacak öğeleri yaz; emir cümleleri kullanma. Genel şablondaki yasaklar kabul kriteri olarak kalabilir. |
+| Uzun sekans / devamlılık | Destekleniyorsa onaylı son kareyi sonraki klibin başlangıcı yap; kurguda ortak kareyi ayıkla ve birleşimde kimlik/ışık/hareket sıçramasını incele. Metinden üretimde sabit karakter/ses tanımını tekrar kullan; desteklenen seed kaydedilebilir, kimlik garantisi değildir. |
+
+Özgün I2V örneği: `The camera stays fixed as the subject slowly turns toward the doorway. The curtain moves gently in the breeze.` Hedefe göre yalnız gerekli hareketi ekle. Her deneme için mevcut G1–G5 izin, maliyet ve kalite kuralları geçerlidir.
+
+Kaynaklar: [Runway Image to Video Prompting Guide](https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide), [Runway Text to Video Prompting Guide](https://help.runwayml.com/hc/en-us/articles/42460036199443-Text-to-Video-Prompting-Guide), [Runway Introduction to Prompting](https://help.runwayml.com/hc/en-us/articles/47313698911891-Introduction-to-Prompting), [Google video best practices](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/best-practice), [Google video prompt guide](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide).
