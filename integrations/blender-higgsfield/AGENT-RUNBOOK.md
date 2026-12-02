@@ -69,3 +69,7 @@ Bu tablodaki örnek fikirlerin hepsi hazır uygulamalar değildir. Yalnızca ör
 Kullanıcı "videodaki gibi yap" dediğinde:
 
 `Bu repodaki AGENTS.md ve integrations/blender-higgsfield/{AGENTS.md,AGENT-RUNBOOK.md,docs/VIDEO-ENVANTER.md} dosyalarını oku. Önce doctor çalıştır, eksikleri ve gerçekten çalışan araçları raporla. Hiçbir ücretli servis isteği veya tam render yapmadan önce ücretsiz ve denetlenebilir önizleme öner. Mevcut Video Üretim Atölyesi onay protokolünü koru.`
+
+## 7. Üretken video kalite kapıları ve deneyim kaydı
+
+[Üretim bilgi kütüphanesi](docs/production-knowledge/README.md) ve [protokolü](docs/production-knowledge/PRODUCTION-PROTOCOL.md) ile her shot için risk ID'si, referans rolü, değişecek/korunacak öğeler, ücretsiz önizleme ve kabul testi hazırla. [Hata kütüphanesi](docs/production-knowledge/FAILURE-PATTERNS.md) geçmiş vaka derslerini içerir; güncel model özellikleri ayrı doğrulanır. Ücret ve kullanıcı izinleri geçerli kalır. Aday çıktının gerçek görsel kontrolünü yap; aynı hata tekrar ederse hipotez/yöntem değiştir ve [deneyim kaydına](docs/production-knowledge/LEARNING-LOG.md) işle. Yalnız doğrulanmış kendi sonuçlarını DOĞRULANDI olarak işaretle.
