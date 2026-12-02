@@ -149,3 +149,7 @@ Windows'ta yerel üretim ve iki ajan bağlantısının gerçek çalıştırma so
 ## Kaynaklar
 
 Üretim yaklaşımı için [Avenox Studio](https://github.com/avenoxai/avenoxskills/tree/main/avenox-studio), onaylı kesim ve pano akışı için [Sirio Berati](https://github.com/sirioberati/YouTube-AI-Video-Editing-System) ve ayrı kurgu seçeneği için [video-use](https://github.com/browser-use/video-use) incelendi. Paket kendi örneklerini ve kodunu içerir.
+
+## AI video üretim bilgisi — hatayı önleme
+
+[Üretim bilgi kütüphanesi](integrations/blender-higgsfield/docs/production-knowledge/README.md), AI vs VFX: Round Three eğitiminden çıkarılan hata örüntülerini, önleyici kuralları, referans/prompt şablonlarını, kalite kapılarını ve deneyim kayıt sistemini içerir. Üretken video, ürün reklamı, karakter, kamera, hareket ve VFX işlerinde **üretimden önce** ilgili kategoriyi oku. Kaynak gözlemleri ile kendi doğrulanmış testlerini ayır; bu rehber otomatik üretim veya hatasızlık garantisi değildir.
