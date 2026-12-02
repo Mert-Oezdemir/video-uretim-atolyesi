@@ -36,6 +36,15 @@ source_url: ""
 - **HF-VFX-004 / POS-01:** Uzak yaratığın konumu/odak uyumsuzluğu; işaretli kare ve derinliğe uygun referans kullanıldı. Kaynak: [03:18–04:29](https://youtu.be/X7Uw_cWBpzs?t=198). Kanıt: VAKA; kendi testimiz NOT_VERIFIED. Kural: ölçek/odak rehberi olmadan riskli kompozisyon üretimine geçme.
 - **HF-VFX-005 / ID-03:** Kimlik ve kadraj tutarlılığı için sade dublör ve başlangıç karesi kullanıldı. Kaynak: [11:53–12:37](https://youtu.be/X7Uw_cWBpzs?t=713). Kanıt: VAKA; kendi testimiz NOT_VERIFIED. Kural: karmaşık kimlik değişiminde basit maske yeterli değilse nötr dublör ve kompozisyon referansı değerlendir.
 
+## Animals vaka kayıtları — kendi render'ımız değil
+
+Kaynak: kullanıcı tarafından verilen Animals transkripti; [zaman kodları ve ayrıntı](CASE-ANIMALS.md). Tüm kayıtlar VAKA, kendi testimiz NOT_VERIFIED; kredi toplamı bilinmiyor, kaynak URL'si verilmedi.
+
+- **HF-AN-001 / AN-ACT-01:** 07:46–09:24. Anlatıcı ikna amacı, bakış ve duraksamayı tanımlayıp sonra sesi seçti. Kural: önce gözlemlenebilir performans, sonra ses uyumu.
+- **HF-AN-002 / AN-GEO-01:** 11:56–12:45. Kapı engeli işe yaramayınca göğüs hizasında kalas eklendi. Kural: eylemin başarısını fiziksel kabul testiyle doğrula.
+- **HF-AN-003 / AN-COST-01, AN-SWAP-01:** 07:25–07:43, 09:33–10:26, 15:23–15:42. Düşük çözünürlük ve swap ile aday seçimi. Kural: sağlayıcı desteği, açık maliyet izni ve küçük kapsamlı test; iyi adayı sakla.
+- **HF-AN-004 / AN-CAM-01, AN-CUT-01:** 13:30–15:23. Tepkilerin görünmesi için kamera değişti; röportaj ile yaşanan olay karşılaştırıldı, final ortam sesiyle bırakıldı. Kural: kadraj, kurgu ve sesin anlatı hedefini test et.
+
 ## Yeni dersleri kalıcı hale getirme
 
 1. Belirtiyi kanıtla; olası nedeni hipotez olarak yaz.
