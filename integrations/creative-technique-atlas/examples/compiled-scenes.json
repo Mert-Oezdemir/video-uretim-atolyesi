@@ -1,0 +1,477 @@
+[
+  {
+    "scene_id": "historical-rescue",
+    "duration_seconds": 6,
+    "aspect_ratio": "9:16",
+    "visual_prompt_en": "A fictional mine worker holding a lantern in a dark abandoned tunnel. The worker hears a distant voice, looks toward the tunnel, and cautiously steps forward. Aspect ratio 9:16. Emotion intent: Suspense, determination, uncertainty. Preserve worker identity, coat, lantern hand, location and lighting direction.. No overlay text in generated frame. No sudden camera reversal. Cinematic 2D Illustration: drawn characters with dramatic staging and film-like light; Textured Cartoon: simplified figures with visible paper or brush texture; Variable Line Weight: thicker and thinner lines shaping depth; Cel Shading: discrete hard-edged light and shadow bands; Rim Light: bright outline separating subject from background; Low-key Lighting: shadow-dominant image with strong contrast; Teal and Orange: cool blue-green tones opposed by warm orange; Medium Close-up: frame chest and head; Negative Space: leave intentional empty space around subject",
+    "motion_prompt_en": "The worker hears a distant voice, looks toward the tunnel, and cautiously steps forward. Dolly In: translate camera toward subject; Anticipation: show preparation before the primary action; Slow In and Slow Out: accelerate and decelerate around key poses",
+    "audio_plan_en": "Room Tone: record quiet acoustic character of location; Foley: perform synchronized everyday action sounds; Sound Perspective: communicate distance through level, tone and reflections; Underscore: music supporting scene without dominating speech",
+    "editing_plan_en": "Hard Cut: switch directly between shots",
+    "technique_ids": {
+      "visual_ids": [
+        "illustration_style.cinematic-2d-illustration",
+        "illustration_style.textured-cartoon",
+        "line_texture.variable-line-weight",
+        "shading_render.cel-shading",
+        "lighting.rim-light",
+        "lighting.low-key-lighting",
+        "color.teal-and-orange",
+        "shot_size.medium-close-up",
+        "composition.negative-space"
+      ],
+      "motion_ids": [
+        "camera_movement.dolly-in",
+        "animation_principle.anticipation",
+        "animation_principle.slow-in-and-slow-out"
+      ],
+      "audio_ids": [
+        "sound_story.room-tone",
+        "sound_story.foley",
+        "sound_story.sound-perspective",
+        "music.underscore"
+      ],
+      "editing_ids": [
+        "editing.hard-cut"
+      ]
+    },
+    "source_resources": [
+      {
+        "id": "moma",
+        "url": "https://www.moma.org/collection/terms/",
+        "name": "MoMA art terms",
+        "kind": "museum glossary"
+      },
+      {
+        "id": "getty",
+        "url": "https://www.getty.edu/vow/AATSearchPage.jsp",
+        "name": "Getty Art & Architecture Thesaurus",
+        "kind": "controlled vocabulary"
+      },
+      {
+        "id": "pixar",
+        "url": "https://en.khanacademy.org/computing/pixar/storytelling/visual-language",
+        "name": "Pixar in a Box: visual language",
+        "kind": "education"
+      },
+      {
+        "id": "blender",
+        "url": "https://docs.blender.org/manual/en/latest/",
+        "name": "Blender manual",
+        "kind": "technical documentation"
+      },
+      {
+        "id": "acmi",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-cinematography/",
+        "name": "ACMI cinematography",
+        "kind": "education"
+      },
+      {
+        "id": "studio",
+        "url": "https://www.studiobinder.com/blog/cinematography-techniques-no-film-school/",
+        "name": "StudioBinder cinematography",
+        "kind": "industry education"
+      },
+      {
+        "id": "ffmpeg",
+        "url": "https://ffmpeg.org/ffmpeg-filters.html",
+        "name": "FFmpeg filters",
+        "kind": "technical documentation"
+      },
+      {
+        "id": "adobe12",
+        "url": "https://www.adobe.com/tr/creativecloud/animation/discover/principles-of-animation.html",
+        "name": "Adobe: animation principles",
+        "kind": "education"
+      },
+      {
+        "id": "animation",
+        "url": "https://www.khanacademy.org/pixar/animate",
+        "name": "Pixar in a Box: animation",
+        "kind": "education"
+      },
+      {
+        "id": "sound",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-sound-recording/",
+        "name": "ACMI sound recording",
+        "kind": "education"
+      },
+      {
+        "id": "foley",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/creating-an-outstanding-production-resource/",
+        "name": "ACMI production resources",
+        "kind": "education"
+      },
+      {
+        "id": "production",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-resource/",
+        "name": "ACMI film production toolkit",
+        "kind": "education"
+      },
+      {
+        "id": "freesound",
+        "url": "https://freesound.org/help/faq/",
+        "name": "Freesound licensing FAQ",
+        "kind": "license guidance"
+      },
+      {
+        "id": "edit",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-editing/",
+        "name": "ACMI editing",
+        "kind": "education"
+      }
+    ],
+    "warnings": [],
+    "capability_note": "Model-agnostic text cues; actual tool capability, parameters, licensing and output must be independently verified."
+  },
+  {
+    "scene_id": "tender-memory",
+    "duration_seconds": 7,
+    "aspect_ratio": "9:16",
+    "visual_prompt_en": "A fictional elderly person holding an old letter at a kitchen window. They unfold the letter and smile gently. Aspect ratio 9:16. Emotion intent: Nostalgia, warmth. Keep hand position, letter and clothing consistent.. Avoid over-dramatic music. Watercolor: transparent washes and visible paper; Storybook Illustration: readable narrative scenes with expressive characters; Pastel Palette: light softened hues; Soft Light: large apparent source producing gradual shadows; Golden Hour: low warm sunlight near sunrise or sunset; Close-up: face or object dominates frame; Round Shapes: soft curved silhouette; often gentle or playful",
+    "motion_prompt_en": "They unfold the letter and smile gently. Static Shot: lock camera position and orientation; Secondary Action: support main action with subsidiary movement",
+    "audio_plan_en": "Foley: perform synchronized everyday action sounds; Ambience: continuous environmental sound bed; Minimalist Score: repeated restrained musical patterns",
+    "editing_plan_en": "L-cut: outgoing audio continues after picture cut",
+    "technique_ids": {
+      "visual_ids": [
+        "medium.watercolor",
+        "illustration_style.storybook-illustration",
+        "color.pastel-palette",
+        "lighting.soft-light",
+        "lighting.golden-hour",
+        "shot_size.close-up",
+        "character_design.round-shapes"
+      ],
+      "motion_ids": [
+        "camera_movement.static-shot",
+        "animation_principle.secondary-action"
+      ],
+      "audio_ids": [
+        "sound_story.foley",
+        "sound_story.ambience",
+        "music.minimalist-score"
+      ],
+      "editing_ids": [
+        "editing.l-cut"
+      ]
+    },
+    "source_resources": [
+      {
+        "id": "moma",
+        "url": "https://www.moma.org/collection/terms/",
+        "name": "MoMA art terms",
+        "kind": "museum glossary"
+      },
+      {
+        "id": "getty",
+        "url": "https://www.getty.edu/vow/AATSearchPage.jsp",
+        "name": "Getty Art & Architecture Thesaurus",
+        "kind": "controlled vocabulary"
+      },
+      {
+        "id": "pixar",
+        "url": "https://en.khanacademy.org/computing/pixar/storytelling/visual-language",
+        "name": "Pixar in a Box: visual language",
+        "kind": "education"
+      },
+      {
+        "id": "ffmpeg",
+        "url": "https://ffmpeg.org/ffmpeg-filters.html",
+        "name": "FFmpeg filters",
+        "kind": "technical documentation"
+      },
+      {
+        "id": "blender",
+        "url": "https://docs.blender.org/manual/en/latest/",
+        "name": "Blender manual",
+        "kind": "technical documentation"
+      },
+      {
+        "id": "acmi",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-cinematography/",
+        "name": "ACMI cinematography",
+        "kind": "education"
+      },
+      {
+        "id": "studio",
+        "url": "https://www.studiobinder.com/blog/cinematography-techniques-no-film-school/",
+        "name": "StudioBinder cinematography",
+        "kind": "industry education"
+      },
+      {
+        "id": "adobe12",
+        "url": "https://www.adobe.com/tr/creativecloud/animation/discover/principles-of-animation.html",
+        "name": "Adobe: animation principles",
+        "kind": "education"
+      },
+      {
+        "id": "animation",
+        "url": "https://www.khanacademy.org/pixar/animate",
+        "name": "Pixar in a Box: animation",
+        "kind": "education"
+      },
+      {
+        "id": "sound",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-sound-recording/",
+        "name": "ACMI sound recording",
+        "kind": "education"
+      },
+      {
+        "id": "foley",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/creating-an-outstanding-production-resource/",
+        "name": "ACMI production resources",
+        "kind": "education"
+      },
+      {
+        "id": "production",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-resource/",
+        "name": "ACMI film production toolkit",
+        "kind": "education"
+      },
+      {
+        "id": "freesound",
+        "url": "https://freesound.org/help/faq/",
+        "name": "Freesound licensing FAQ",
+        "kind": "license guidance"
+      },
+      {
+        "id": "edit",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-editing/",
+        "name": "ACMI editing",
+        "kind": "education"
+      }
+    ],
+    "warnings": [],
+    "capability_note": "Model-agnostic text cues; actual tool capability, parameters, licensing and output must be independently verified."
+  },
+  {
+    "scene_id": "noir-mystery",
+    "duration_seconds": 5,
+    "aspect_ratio": "9:16",
+    "visual_prompt_en": "A fictional detective outside a closed shop at night. The detective notices an envelope beneath the door. Aspect ratio 9:16. Emotion intent: Mystery and suspicion. Maintain envelope placement and wet street geography.. Noir Illustration: shadow-driven mystery composition; Cross-hatching: intersecting lines forming tonal values; Achromatic Palette: neutral black white and gray values; Chiaroscuro: dramatic contrast modeling volume; Insert Shot: isolate relevant object or action detail",
+    "motion_prompt_en": "The detective notices an envelope beneath the door. Tilt: rotate camera vertically without translation; Rack Focus: shift attention by changing focus distance during shot",
+    "audio_plan_en": "Off-screen Sound: story-world sound outside framing; Sound Motif: recurring sound tied to narrative element; Silence: deliberate absence or reduction of sound",
+    "editing_plan_en": "Match on Action: continue action across shot change",
+    "technique_ids": {
+      "visual_ids": [
+        "illustration_style.noir-illustration",
+        "line_texture.cross-hatching",
+        "color.achromatic-palette",
+        "lighting.chiaroscuro",
+        "shot_size.insert-shot"
+      ],
+      "motion_ids": [
+        "camera_movement.tilt",
+        "lens_focus.rack-focus"
+      ],
+      "audio_ids": [
+        "sound_story.off-screen-sound",
+        "sound_story.sound-motif",
+        "sound_story.silence"
+      ],
+      "editing_ids": [
+        "editing.match-on-action"
+      ]
+    },
+    "source_resources": [
+      {
+        "id": "moma",
+        "url": "https://www.moma.org/collection/terms/",
+        "name": "MoMA art terms",
+        "kind": "museum glossary"
+      },
+      {
+        "id": "getty",
+        "url": "https://www.getty.edu/vow/AATSearchPage.jsp",
+        "name": "Getty Art & Architecture Thesaurus",
+        "kind": "controlled vocabulary"
+      },
+      {
+        "id": "pixar",
+        "url": "https://en.khanacademy.org/computing/pixar/storytelling/visual-language",
+        "name": "Pixar in a Box: visual language",
+        "kind": "education"
+      },
+      {
+        "id": "ffmpeg",
+        "url": "https://ffmpeg.org/ffmpeg-filters.html",
+        "name": "FFmpeg filters",
+        "kind": "technical documentation"
+      },
+      {
+        "id": "blender",
+        "url": "https://docs.blender.org/manual/en/latest/",
+        "name": "Blender manual",
+        "kind": "technical documentation"
+      },
+      {
+        "id": "acmi",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-cinematography/",
+        "name": "ACMI cinematography",
+        "kind": "education"
+      },
+      {
+        "id": "studio",
+        "url": "https://www.studiobinder.com/blog/cinematography-techniques-no-film-school/",
+        "name": "StudioBinder cinematography",
+        "kind": "industry education"
+      },
+      {
+        "id": "sound",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-sound-recording/",
+        "name": "ACMI sound recording",
+        "kind": "education"
+      },
+      {
+        "id": "foley",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/creating-an-outstanding-production-resource/",
+        "name": "ACMI production resources",
+        "kind": "education"
+      },
+      {
+        "id": "production",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-resource/",
+        "name": "ACMI film production toolkit",
+        "kind": "education"
+      },
+      {
+        "id": "freesound",
+        "url": "https://freesound.org/help/faq/",
+        "name": "Freesound licensing FAQ",
+        "kind": "license guidance"
+      },
+      {
+        "id": "edit",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-editing/",
+        "name": "ACMI editing",
+        "kind": "education"
+      }
+    ],
+    "warnings": [],
+    "capability_note": "Model-agnostic text cues; actual tool capability, parameters, licensing and output must be independently verified."
+  },
+  {
+    "scene_id": "science-explainer",
+    "duration_seconds": 8,
+    "aspect_ratio": "16:9",
+    "visual_prompt_en": "A simplified diagram of a seed germinating in soil. Show roots growing downward and a shoot emerging above ground. Aspect ratio 16:9. Emotion intent: Clarity and curiosity. Flat Vector: clean shape edges and broad flat fills; Scientific Illustration: accurate explanatory anatomy or structures; Layered Composition: separate foreground, middle ground and background; Analogous Palette: neighboring hues on a color wheel; High-key Lighting: bright image with relatively low contrast",
+    "motion_prompt_en": "Show roots growing downward and a shoot emerging above ground. Motion Graphics: animate graphic elements and typography; Easing: shape interpolation speed; Static Shot: lock camera position and orientation",
+    "audio_plan_en": "Voice-over: spoken narration over imagery; Underscore: music supporting scene without dominating speech; Ducking: reduce background when priority signal occurs",
+    "editing_plan_en": "Dissolve: gradually blend outgoing and incoming images",
+    "technique_ids": {
+      "visual_ids": [
+        "illustration_style.flat-vector",
+        "illustration_style.scientific-illustration",
+        "composition.layered-composition",
+        "color.analogous-palette",
+        "lighting.high-key-lighting"
+      ],
+      "motion_ids": [
+        "animation_method.motion-graphics",
+        "animation_principle.easing",
+        "camera_movement.static-shot"
+      ],
+      "audio_ids": [
+        "sound_story.voice-over",
+        "music.underscore",
+        "audio_record_mix.ducking"
+      ],
+      "editing_ids": [
+        "editing.dissolve"
+      ]
+    },
+    "source_resources": [
+      {
+        "id": "moma",
+        "url": "https://www.moma.org/collection/terms/",
+        "name": "MoMA art terms",
+        "kind": "museum glossary"
+      },
+      {
+        "id": "getty",
+        "url": "https://www.getty.edu/vow/AATSearchPage.jsp",
+        "name": "Getty Art & Architecture Thesaurus",
+        "kind": "controlled vocabulary"
+      },
+      {
+        "id": "pixar",
+        "url": "https://en.khanacademy.org/computing/pixar/storytelling/visual-language",
+        "name": "Pixar in a Box: visual language",
+        "kind": "education"
+      },
+      {
+        "id": "acmi",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-cinematography/",
+        "name": "ACMI cinematography",
+        "kind": "education"
+      },
+      {
+        "id": "studio",
+        "url": "https://www.studiobinder.com/blog/cinematography-techniques-no-film-school/",
+        "name": "StudioBinder cinematography",
+        "kind": "industry education"
+      },
+      {
+        "id": "ffmpeg",
+        "url": "https://ffmpeg.org/ffmpeg-filters.html",
+        "name": "FFmpeg filters",
+        "kind": "technical documentation"
+      },
+      {
+        "id": "blender",
+        "url": "https://docs.blender.org/manual/en/latest/",
+        "name": "Blender manual",
+        "kind": "technical documentation"
+      },
+      {
+        "id": "animation",
+        "url": "https://www.khanacademy.org/pixar/animate",
+        "name": "Pixar in a Box: animation",
+        "kind": "education"
+      },
+      {
+        "id": "adobe12",
+        "url": "https://www.adobe.com/tr/creativecloud/animation/discover/principles-of-animation.html",
+        "name": "Adobe: animation principles",
+        "kind": "education"
+      },
+      {
+        "id": "sound",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-sound-recording/",
+        "name": "ACMI sound recording",
+        "kind": "education"
+      },
+      {
+        "id": "foley",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/creating-an-outstanding-production-resource/",
+        "name": "ACMI production resources",
+        "kind": "education"
+      },
+      {
+        "id": "production",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-resource/",
+        "name": "ACMI film production toolkit",
+        "kind": "education"
+      },
+      {
+        "id": "freesound",
+        "url": "https://freesound.org/help/faq/",
+        "name": "Freesound licensing FAQ",
+        "kind": "license guidance"
+      },
+      {
+        "id": "ebu",
+        "url": "https://adm.ebu.io/guidelines/reference/adm_elements/loudness_metadata.html",
+        "name": "EBU loudness metadata",
+        "kind": "technical documentation"
+      },
+      {
+        "id": "edit",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-editing/",
+        "name": "ACMI editing",
+        "kind": "education"
+      }
+    ],
+    "warnings": [],
+    "capability_note": "Model-agnostic text cues; actual tool capability, parameters, licensing and output must be independently verified."
+  }
+]
