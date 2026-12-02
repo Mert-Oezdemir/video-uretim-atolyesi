@@ -1,0 +1,13 @@
+{
+  "subject": "A fictional mine worker holding a lantern",
+  "setting": "a dark abandoned tunnel",
+  "key_pose": "alert expression, lantern held near chest",
+  "continuity": "same face, coat, lantern hand and light direction",
+  "aspect_ratio": "9:16",
+  "action": "The worker hears a distant voice and turns slowly",
+  "duration_seconds": 6,
+  "end_state": "worker facing the tunnel opening",
+  "audio_context": "quiet tunnel, distant wind and soft footsteps",
+  "edit_context": "cut from tunnel establishing shot to the worker reaction",
+  "extra_exclusions": "No glossy 3D rendering"
+}
