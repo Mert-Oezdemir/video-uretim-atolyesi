@@ -22,6 +22,10 @@
 | [examples/scenes.json](examples/scenes.json) | Dört örnek sahne |
 | [examples/compiled-scenes.json](examples/compiled-scenes.json) | Örnek derlenmiş prompt ve plan çıktıları |
 
+## Hazır prompt kütüphanesi
+
+[Prompt kütüphanesi](prompts/README.md): 666 tekil teknik promptu, 20 stil paketi ve 17 ajan çalışma promptu. Görsel, hareket, ses, kurgu ve negatif promptlar ayrı; CLI ile değişkenler doldurulabilir. Model/medya render testleri yapılmamıştır.
+
 ## Kapsam
 
 | Kategori | Terim |
