@@ -161,3 +161,7 @@ Windows'ta yerel üretim ve iki ajan bağlantısının gerçek çalıştırma so
 ## Creative Technique Atlas (opsiyonel)
 
 [Creative Technique Atlas](integrations/creative-technique-atlas/README.md) — 666 İngilizce/Türkçe çizim, animasyon, sinematografi, kurgu, renk, ışık ve ses terimi; JSON katalog, kaynak bağlantıları, sahne prompt derleyicisi ve ajan talimatları. Bağımsız modül; mevcut üretim akışını değiştirmez.
+
+## Yaratıcı yönetmenlik ve AI video bilgi kütüphanesi
+
+[**Cinematic Video Production Skill**](skills/cinematic-video-production/SKILL.md) yeni video/animasyon için tür, konu, hedef kitle, duygu, renk, sanat yönetimi, storyboard/mockup, kamera, lens, hareket ve üretim yolunu gerekçeli seçmeye yardımcı olur. [Bilgi kütüphanesi](integrations/blender-higgsfield/docs/production-knowledge/README.md) içinde [Passport Crush](integrations/blender-higgsfield/docs/production-knowledge/CASE-PASSPORT-CRUSH.md) dahil vaka çalışmaları, hata örüntüleri ve kalite kapıları vardır. Ajan ihtiyaca göre okur, gerektiğinde kullanıcıya soru sorar veya güncel kaynakları araştırır. Skill ve YAML şablonları rehberdir; yeni runtime bağımlılığı, otomatik kurulum veya yerelde doğrulanmış render değildir. Ana iş akışı ve onay kuralları aynen geçerlidir.
