@@ -73,3 +73,7 @@ Kullanıcı "videodaki gibi yap" dediğinde:
 ## 7. Üretken video kalite kapıları ve deneyim kaydı
 
 [Üretim bilgi kütüphanesi](docs/production-knowledge/README.md) ve [protokolü](docs/production-knowledge/PRODUCTION-PROTOCOL.md) ile her shot için risk ID'si, referans rolü, değişecek/korunacak öğeler, ücretsiz önizleme ve kabul testi hazırla. [Hata kütüphanesi](docs/production-knowledge/FAILURE-PATTERNS.md) geçmiş vaka derslerini içerir; güncel model özellikleri ayrı doğrulanır. Ücret ve kullanıcı izinleri geçerli kalır. Aday çıktının gerçek görsel kontrolünü yap; aynı hata tekrar ederse hipotez/yöntem değiştir ve [deneyim kaydına](docs/production-knowledge/LEARNING-LOG.md) işle. Yalnız doğrulanmış kendi sonuçlarını DOĞRULANDI olarak işaretle.
+
+## 8. İnsan kamera performansı (telefon)
+
+POV, QR, gyro, telefonla canlı kamera veya doğal handheld talebinde [phone-camera/README.md](phone-camera/README.md) ve [PROMPTS.md](phone-camera/PROMPTS.md) oku. Tek başlangıç kamera keyframe'i, bağımsız aktör animasyonu, take başına yeni sahne ve referans dosyası. QR_LIVE, CAMERA_RECORD, REFERENCE_RENDER ve MODEL_REFERENCE ayrı kabul kapılarıdır; gerçek kanıt yoksa NOT_VERIFIED. Eklenti çalışmazsa manuel Blender/CamSketch alternatifi sun. Kredi/medya onayı değişmez.
