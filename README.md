@@ -169,3 +169,7 @@ Windows'ta yerel üretim ve iki ajan bağlantısının gerçek çalıştırma so
 ## Disiplinler arası görsel üretim rehberleri
 
 [Visual Production Foundations](docs/visual-production/README.md) ve [ajan skill'i](skills/visual-production-foundations/SKILL.md): geleneksel sanat, Blender/3D, oyun/realtime, sinema/VFX/kurgu/ses, AI/hybrid yöntemleri, kullanıcı brief'i, İngilizce–Türkçe terimler ve kaynak araştırma protokolü. Bilgi katmanıdır; oyun motoru veya yeni bağımlılık kurmaz. Mevcut video araçları ve onay akışı korunur.
+
+## Telefon kontrollü Blender kamerası (opsiyonel)
+
+[Telefon kamera yöntemi](integrations/blender-higgsfield/phone-camera/README.md): sade 3B bloklama, QR/gyro ile insan kamera performansı, yerel MP4 referansı ve isteğe bağlı AI dönüşümü. Özgün başlangıç sahnesi, prompt ve take manifesti içerir. CamSketch alternatifidir; yeni zorunlu bağımlılık yok. Canlı telefon/Blender ve bulut üretimi henüz doğrulanmadı.
