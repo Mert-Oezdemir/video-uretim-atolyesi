@@ -165,3 +165,7 @@ Windows'ta yerel üretim ve iki ajan bağlantısının gerçek çalıştırma so
 ## Yaratıcı yönetmenlik ve AI video bilgi kütüphanesi
 
 [**Cinematic Video Production Skill**](skills/cinematic-video-production/SKILL.md) yeni video/animasyon için tür, konu, hedef kitle, duygu, renk, sanat yönetimi, storyboard/mockup, kamera, lens, hareket ve üretim yolunu gerekçeli seçmeye yardımcı olur. [Bilgi kütüphanesi](integrations/blender-higgsfield/docs/production-knowledge/README.md) içinde [Passport Crush](integrations/blender-higgsfield/docs/production-knowledge/CASE-PASSPORT-CRUSH.md) dahil vaka çalışmaları, hata örüntüleri ve kalite kapıları vardır. Ajan ihtiyaca göre okur, gerektiğinde kullanıcıya soru sorar veya güncel kaynakları araştırır. Skill ve YAML şablonları rehberdir; yeni runtime bağımlılığı, otomatik kurulum veya yerelde doğrulanmış render değildir. Ana iş akışı ve onay kuralları aynen geçerlidir.
+
+## Disiplinler arası görsel üretim rehberleri
+
+[Visual Production Foundations](docs/visual-production/README.md) ve [ajan skill'i](skills/visual-production-foundations/SKILL.md): geleneksel sanat, Blender/3D, oyun/realtime, sinema/VFX/kurgu/ses, AI/hybrid yöntemleri, kullanıcı brief'i, İngilizce–Türkçe terimler ve kaynak araştırma protokolü. Bilgi katmanıdır; oyun motoru veya yeni bağımlılık kurmaz. Mevcut video araçları ve onay akışı korunur.
