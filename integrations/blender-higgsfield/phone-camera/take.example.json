@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "shot_id": "gallery-01",
+  "take_id": "take-01",
+  "status": "PLANNED",
+  "duration_seconds": 8,
+  "fps": 24,
+  "aspect_ratio": "16:9",
+  "camera": {
+    "mode": "walking",
+    "initial_lens_mm": 35,
+    "gyro_verified": false,
+    "recorded_motion_verified": false
+  },
+  "artifacts": {
+    "blend": null,
+    "reference_mp4": null,
+    "character_refs": [],
+    "location_refs": [],
+    "prompt": null,
+    "ffprobe_json": null
+  },
+  "provider": {
+    "name": null,
+    "model": null,
+    "video_reference_verified": false,
+    "estimated_credits": null,
+    "actual_credits": null,
+    "upload_approved": false,
+    "generation_approved": false
+  },
+  "qa": {
+    "preview_reviewed": false,
+    "final_verified": false,
+    "findings": []
+  },
+  "sources": [
+    "https://www.youtube.com/watch?v=p6ieQXvH-bw"
+  ],
+  "next_action": "Create and review local blockout"
+}
