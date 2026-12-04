@@ -38,3 +38,17 @@ Kaynak: [Animals transkript özeti](CASE-ANIMALS.md); aşağıdaki AN-* kimlikle
 ## Genelleştirme
 
 Ürün reklamı: REF-01 ve MAT-01 ile ürün geometrisini/marka detayını koru; POS-01 ile perspektif, MOT-01 ile kamera/obje yolunu yönet. İnsan anlatımı: ID-01/03 yalnız izinli referanslarda; DIR-01 bakış ve performans. Mimari/3D: POS-01, MOT-01, ENG-01; ölçü ve hassasiyet gerekiyorsa deterministik 3D. Her öneri yeni projede test edilmeli.
+
+## Passport Crush — PC-* örüntüleri
+
+[Vaka ve zaman kodları](CASE-PASSPORT-CRUSH.md); tümü VAKA/ÖNERİ, yerel NOT_VERIFIED. Nedenler hipotezdir.
+
+| ID | Belirti / kaynak zamanı | Önleme | Kabul |
+|---|---|---|---|
+| PC-STYLE-01 | 10:24–11:54, düz/uyumsuz çevre | Erken hareketli style test; renk/ışık alternatiflerini karşılaştır | Özne ayrışır, ışık yönü ve derinlik tutarlı |
+| PC-TEX-01 | 12:37–13:59, boyalı araç hareket halinde yüzeye oturmuyor | Hareketli varlık dokusunu sadeleştir; fonla birlikte test | Doku kaymıyor/flicker yok |
+| PC-REF-01 | 22:02–22:48, boş araçta rastgele karakter | Gerekli karakter ve koltuk konumlarını tanımla, referansı ekle | Yalnız planlı kişiler |
+| PC-PREVIS-01 | 22:48–23:35, yakın gri proxy anlaşılmıyor | Kamera geri, çevre/temas/ölçek görünür | Eylem ve coğrafya okunur |
+| PC-LOCK-01 | 23:35–24:49, tasarım değişikliği kamera drift ve aksesuar kaybı | İyi kadraj referansını onaylı karakterle eşleştir; çelişkileri düzelt | Kamera, karakter ve aksesuar aynı |
+| PC-ACT-01 | 25:03–26:57, ince el/obje tepkisi ve duraksama başarısız | Beat/prop state, split shot, rig/keyframe veya kompozit | Eylem sırası, tepki, temas ve kimlik |
+| PC-PROXY-01 | 26:08–26:57, detaylı proxy asıl tasarımı bastırıyor | Görünüm/hareket rollerini ayır; okunur fakat nötr proxy; alternatif motor | Hareket ve final tasarım aynı anda korunuyor |
