@@ -40,3 +40,7 @@ Yalnız ilgili dosyaları oku; tüm kütüphaneyi her çağrıda yükleme. Sadec
 ## Teslim formatı
 
 Yaratıcı brief + gerekçeli stil/renk/kamera seçimi; gerekiyorsa alternatifler, storyboard/shot list, asset manifesti, riskler, kaynaklar, önerilen motor, maliyet/izin durumu, kabul testleri. Sonuçta gerçekten üretilen dosyalar ve NOT_VERIFIED/BLOCKED noktaları. Şablonlar manuel veri sözleşmesidir; otomatik yükleme, şema validasyonu veya render garantisi yoktur.
+
+## Disiplinler arası temel bilgi
+
+Görsel sanat, 3D model/rig/export, oyun motoru, kurgu/VFX veya AI teknikleri hakkında ek bilgi gerektiğinde [Visual Production Foundations](../../docs/visual-production/README.md) üzerinden ilgili modülü aç. [Kullanıcı brief'i](../../docs/visual-production/AGENT-INTAKE.md) ve [kaynak araştırması](../../docs/visual-production/SOURCES.md) ortak yöntemdir. Video skill'inin mevcut aşamaları ve izinleri korunur.
