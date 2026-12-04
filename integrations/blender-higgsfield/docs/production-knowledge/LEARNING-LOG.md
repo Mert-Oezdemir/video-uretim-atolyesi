@@ -52,3 +52,13 @@ Kaynak: kullanıcı tarafından verilen Animals transkripti; [zaman kodları ve 
 3. Kullanıcı onayıyla ve bütçe içinde test edildiyse sonucu/kanıtı kaydet.
 4. Tekrar işe yarayan ve genellenebilir kuralı FAILURE-PATTERNS tablosuna yeni ID ile ekle; aksi halde vaka/öneri statüsünde tut.
 5. Yeni üretim başında ilgili ID'leri shot planına bağla. Eski kuralları çelişkili yeni kanıtla güncelle; önceki gözlemleri silme.
+
+## Passport Crush — kaynak vaka kayıtları (2026-12-04)
+
+Kaynak [vaka](CASE-PASSPORT-CRUSH.md) / [video](https://www.youtube.com/watch?v=reFzEtCG_m8). Tümü VAKA / NOT_VERIFIED, kredi sayısı bilinmiyor; yerel test yapılmadı.
+
+- HF-PC-001 / PC-STYLE-01, PC-TEX-01: 10:24–14:31. Erken testler ışık/doku seçimini değiştirdi; hareket halinde asset kombinasyonunu değerlendir.
+- HF-PC-002 / PC-REF-01: 22:02–22:48. Karakter referansları eklenince istenmeyen yolcular kayboldu; gerekli özne listesini ve rolleri kilitle.
+- HF-PC-003 / PC-PREVIS-01: 22:48–23:35. Kamera geri çekilince proxy okunaklı oldu; bağlam ve temas noktası görünür olmalı.
+- HF-PC-004 / PC-LOCK-01: 23:35–24:49. Kamera referansı ile karakter sheet çelişkisi elle düzeltildi; tüm aktif referansları çapraz kontrol et.
+- HF-PC-005 / PC-ACT-01, PC-PROXY-01: 25:03–26:57. İnce oyunculuk ve prop state çözülmedi; split shot veya geleneksel kontrol yeni hipotezdir, kanıtlanmış çözüm değil.
