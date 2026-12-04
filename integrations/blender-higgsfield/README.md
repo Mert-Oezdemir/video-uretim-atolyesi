@@ -95,3 +95,7 @@ Kaynaklar: [resmî Blender MCP](https://projects.blender.org/lab/blender_mcp/wik
 ## AI video: hata önleme ve öğrenim kütüphanesi
 
 [Production Knowledge](docs/production-knowledge/README.md) — karakter kimliği, gerçekçi materyal, konum/ölçek, odak, hareket fiziği, kamera ve efekt sürekliliği. Vaka dersleri, ön üretim protokolü, prompt şablonları ve deneyim kaydı içerir. Bu modül mevcut kurulum veya render kodunu değiştirmez; ajanların üretim öncesi referansıdır.
+
+## Telefon kontrollü kamera (QR / Gyro)
+
+[Telefon kamera modülü](phone-camera/README.md) — Higgsfield Camera ile insan tarafından oynanan kamera, minimal 3B sahne, ayrı aktör animasyonu, yeniden çekim, MP4 referansı ve AI dönüşümü. [Özgün prompt şablonları](phone-camera/PROMPTS.md), [kaynak notları](phone-camera/SOURCES.md), örnek .blend üretim betiği ve take manifesti. Cihaz/eklenti/render testi henüz yapılmadı; ayrı repo veya zorunlu bağımlılık değil.
