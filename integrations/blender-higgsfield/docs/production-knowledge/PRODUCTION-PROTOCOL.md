@@ -31,3 +31,7 @@ Onaylı adayla renk, ses, altyazı ve kurgu; oyunculuğu seçtikten sonra izinli
 Yetki/maliyet belirsiz; kaynak hakkı yok; model referansı desteklemiyor; kritik kalite kusuru; aynı hata tekrar ediyor; limit doldu; çıktının gerçek dosyası bulunamadı. Durdur, neden ve yerel/ücretsiz alternatif bildir. Hatasızlık garanti edilemez.
 
 İlgili örnek: [Animals vaka çalışması](CASE-ANIMALS.md); riskler AN-* kimlikleriyle [hata kütüphanesinde](FAILURE-PATTERNS.md).
+
+## Yaratıcı karar ve asset-first ek kapısı (G0–G3)
+
+Yeni video/animasyon için [Cinematic Video Production Skill](../../../../skills/cinematic-video-production/SKILL.md) yönlendiricisini kullan. G0: konu, tür, kitle ve hedef duygudan gerekçeli stil/renk/kamera seç; gerektiğinde kullanıcıya birkaç odaklı soru veya seçenek, mevcut bilgiyi tekrar sorma. G1: shot başına DIRECT/PREVIS/TRADITIONAL/HYBRID/REUSE; gerçek araç limitleri ve maliyet. G2: moodboard, style frame, storyboard, asset sürümleri ve referans çelişki kontrolü; ihtiyaç kadar, hazır kurguya gereksiz ek yük yok. G3: animatic ve kritik asset kombinasyonlarını hareket içinde erken test et; performans riski ve proxy okunurluğu. G4–G5 mevcut kalite/izin kuralları korunur. İlgili [tür kararları](CREATIVE-DECISIONS.md) ve [Passport Crush](CASE-PASSPORT-CRUSH.md) vaka riskleri PC-*. Kaynakları, testleri, varsayımları ayır. 
