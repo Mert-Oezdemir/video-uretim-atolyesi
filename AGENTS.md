@@ -48,3 +48,7 @@ Yeni video, animasyon, reklam, belgesel, motion, görsel anlatı, renk tasarım�
 ## Disiplinler arası görsel üretim (Visual Production Foundations)
 
 Blender/3D modelleme, görsel sanat, grafik/illüstrasyon, oyun/realtime 3D, sinema/VFX/animasyon veya AI destekli görsel üretim talebinde [skills/visual-production-foundations/SKILL.md](skills/visual-production-foundations/SKILL.md) ile başla. [docs/visual-production/README.md](docs/visual-production/README.md) üzerinden yalnız ilgili rehberi seç; brief soruları, İngilizce–Türkçe terimler, kaynaklar, klasik/AI teknikleri ve disipline özel kabul testlerini kullan. Oyun talebinde hedef motor ve cihazı doğrula; bir render'ı oynanabilir oyun sayma. Kullanıcıdan bilinen bilgiyi tekrar sorma; kaynak/hak/izin/maliyet belirsizse güvenli taslak ve araştırmayla ilerle. Video isteklerinde mevcut cinematic/motion/runbook yönlendirmeleri ve tüm onay kapıları geçerlidir. Bu kütüphane otomatik kurulum veya yerel test değildir.
+
+## Telefon kontrollü sanal kamera / POV
+
+Telefon, QR, gyro, handheld/POV veya insanın oynadığı kamera hareketi istendiğinde `integrations/blender-higgsfield/phone-camera/README.md`, `PROMPTS.md` ve `SOURCES.md` dosyalarını oku. Yerel demo ile başla; mevcut .blend dosyalarını koru. Telefon eşleştirmesini, gerçek kamera kaydını, referans MP4'ü ve model desteğini ayrı ayrı doğrula; onaysız bulut yüklemesi, kredi veya yayın yok. CamSketch canlı gyro takibi değildir.
