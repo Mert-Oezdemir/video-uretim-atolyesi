@@ -23,3 +23,16 @@ Bu kütüphane, bir üretim deneyiminin derslerini gelecekteki çekimlere taşı
 - Videoda Seedance 2.5, Seedream ve süre sınırları anılır. Bunlar güncel API veya hesap özelliği olarak doğrulanmış değildir; mevcut araç/hesapta kontrol et.
 
 Önce ana [ajan kuralları](../../../../AGENTS.md) ve [runbook](../../AGENT-RUNBOOK.md) geçerlidir. Bulut yüklemesi ve harcama için açık izin gerekir; ham medya, kişisel yüz referansları, kimlik bilgileri ve özel iş kayıtları public repoya konmaz. Öğrenim kaydında yalnız anonimleştirilmiş, paylaşım hakkı olan dersler tutulur.
+
+## Yaratıcı yönetmenlik kütüphanesi (2026-12-04)
+
+Yeni üçüncü vaka: [Passport Crush](CASE-PASSPORT-CRUSH.md), kullanıcının paylaştığı 28 dakikalık Blender + Higgsfield transkripti; VAKA / NOT_VERIFIED. 
+
+- [Tür ve yaratıcı kararlar](CREATIVE-DECISIONS.md): konuya, seyirciye ve amaca göre görsel yön/motor seçimi, araştırma ve soru kuralları.
+- [Renk ve sanat yönetimi](COLOR-ART-DIRECTION.md): palet, ışık, doku, moodboard, renk senaryosu.
+- [Sinematografi](CINEMATOGRAPHY.md): shot size, açı, lens, hareket, kompozisyon ve süreklilik.
+- [Storyboard, mockup, animatic ve shot planı](SHOT-PLANNING.md).
+- [Asset-first](ASSET-FIRST-PIPELINE.md), [12 animasyon ilkesi](ANIMATION-PRINCIPLES.md), [performance gap](PERFORMANCE-GAP.md).
+- [Cinematic Video Production Skill](../../../../skills/cinematic-video-production/SKILL.md) ve manuel shot/asset/QA şablonları: sağlayıcıdan bağımsız, ihtiyaca göre okuma; otomatik entegrasyon veya render değildir.
+
+Kaynaklı genel bilgiler BELGE, özgün yaratıcı kararlar ÖNERİ; kaynak videodaki yöntemler VAKA. Yerel deneme olmadan DOĞRULANDI yazılmaz. Mevcut izin, maliyet ve kalite kapıları geçerlidir.
